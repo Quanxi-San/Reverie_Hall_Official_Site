@@ -12,10 +12,11 @@
             <nav class="nav-left">
                 <ul>
                     <li><a href="#" class="active">Home</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Menu</a></li>
-                    <li><a href="#">Bestiary</a></li>
-                    <li><a href="#">Interior</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="interior.html">Interior</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li><a href="news.html">News</a></li>
                 </ul>
             </nav>
 
@@ -45,15 +46,13 @@
         <div class="hero-background">
             <img src="img/face_img.png" alt="Reverie Hall" class="hero-bg-image">
         </div>
-        <!-- Logo overlapping hero -->
         <div class="logo-overlay">
             <img src="img/logo.png" class="img-logo" alt="Reverie Hall Logo">
         </div>
         <div class="hero-content">
             <h3 class="hero-subtitle">Restaurant · Theater</h3>
             <h1 class="hero-title">Reverie Hall</h1>
-            <h3 class="hero-tagline">✧ The Paradise of Heretics ✧</h3>
-            <p class="hero-description">Welcome to the dinner party, where there's a place at the table for every sin</p>
+            <p class="hero-description">Welcome to the dinner party that will never end</p>
             <a href="#reservation" class="btn hero-btn">Book a table</a>
         </div>
     </section>
@@ -62,23 +61,16 @@
         <div class="container-tranding">
             <div class="block">
                 <a href="#">
-                    <span class="block-title">About</span>
+                    <span class="block-title">About us</span>
                     <img src="img/About.png" alt="About">
                     <span class="block-link">Learn More ⤐</span>
                 </a>
             </div>
             <div class="block">
-                <a href="#">
+                <a href="menu.html">
                     <span class="block-title">Menu</span>
                     <img src="img/Menu.png" alt="Menu">
                     <span class="block-link">View Menu ⤐</span>
-                </a>
-            </div>
-            <div class="block">
-                <a href="#">
-                    <span class="block-title">Bestiary</span>
-                    <img src="img/Bestiary.png" alt="Bestiary">
-                    <span class="block-link">Meet the Characters ⤐</span>
                 </a>
             </div>
             <div class="block">
@@ -88,11 +80,18 @@
                     <span class="block-link">View Photos ⤐</span>
                 </a>
             </div>
+		<div class="block">
+                <a href="#">
+                    <span class="block-title">News</span>
+                    <img src="img/Bestiary.png" alt="Bestiary">
+                    <span class="block-link">Check the innovations ⤐</span>
+                </a>
+            </div>
             <div class="block">
                 <a href="#">
-                    <span class="block-title">Archive</span>
+                    <span class="block-title">Delivery</span>
                     <img src="img/Archive.png" alt="Archive">
-                    <span class="block-link">Read the Chronicle ⤐</span>
+                    <span class="block-link">Order delivery ⤐</span>
                 </a>
             </div>
         </div>
@@ -163,6 +162,16 @@
             </div>
 
             <div class="form-row">
+            <div class="form-group full-width promo-group">
+                <label for="promo-code">Promo Code</label>
+                <div class="promo-wrapper">
+                    <input type="text" id="promo-code" name="promo-code" placeholder="Enter promo code">
+                    <button type="button" class="btn promo-btn" id="apply-promo">Apply</button>
+                </div>
+            </div>
+        </div>
+
+            <div class="form-row">
                 <div class="form-group full-width terms-group">
                     <div class="terms-checkbox">
                         <input type="checkbox" id="terms" required>
@@ -199,6 +208,8 @@
             </iframe>
         </div>
     </section>
+
+    <a href="#"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
 
     <div class="section-divider"></div>
 

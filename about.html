@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Folly — Menu</title>
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <nav class="nav-left">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#" class="active">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="interior.html">Interior</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li><a href="news.html">News</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <ul>
+                    <li><a href="#">Reviews</a></li>
+                </ul>
+                <div class="dropdown">
+                    <button class="btn contact-btn dropdown-toggle">Contact</button>
+                    <div class="dropdown-content">
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Phone</span>
+                            <a href="tel:+79658194210" class="dropdown-value">+7 965 819-42-10</a>
+                        </div>
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Email</span>
+                            <a href="mailto:Reverie.Hall@mail.ru" class="dropdown-value">Reverie.Hall@mail.ru</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="#reservation" class="btn reservation-nav-btn">Reservation</a>
+            </div>
+        </div>
+    </header>
+
+
+        <a href="#"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
+
+    <div class="section-divider"></div>
+    </div>
+   
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-info">
+                    <div class="section-title">Phone</div>
+                    <div class="section-value">+7 965 819-42-10</div>
+                </div>
+                <div class="footer-info">
+                    <div class="section-title">Working Hours</div>
+                    <div class="section-value">
+                        <span>MON-THU: 11:00 — 21:00</span>
+                        <span>FRI-SUN: 12:00 — 21:00</span>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <div class="section-title">Address</div>
+                    <div class="section-value">Moscow, Tverskaya St., 15</div>
+                </div>
+            </div>
+
+            <div class="footer-center">
+                <img src="img/mono.png" class="footer-logo" alt="Velvet Folly">
+            </div>
+
+            <div class="footer-right">
+                <ul class="footer-links">
+                    <li><span class="bullet">☞</span><a href="#">Requisites</a></li>
+                    <li><span class="bullet">☞</span><a href="#">Sanitary Certificate</a></li>
+                    <li><span class="bullet">☞</span><a href="#">House Rules</a></li>
+                    <li><span class="bullet">☞</span><a href="#">Privacy Policy</a></li>
+                    <li><span class="bullet">☞</span><a href="#">Personal Data Processing</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            © Velvet Folly. All rights reserved. 2026<br>18+
+        </div>
+    </footer>
+
+    <div id="diamonds-container"></div>
+
+    <script>
+        function createDiamonds() {
+            const container = document.getElementById('diamonds-container');
+            container.innerHTML = '';
+            const diamondCount = 30;
+
+            for (let i = 0; i < diamondCount; i++) {
+                const diamond = document.createElement('div');
+                diamond.className = 'diamond';
+
+                const left = Math.random() * 100;
+                const duration = Math.random() * 14 + 10;
+                const delay = Math.random() * 25;
+                const opacity = Math.random() * 0.15 + 0.03;
+
+                diamond.style.left = left + '%';
+                diamond.style.animationDuration = duration + 's';
+                diamond.style.animationDelay = delay + 's';
+                diamond.style.opacity = opacity;
+
+                container.appendChild(diamond);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', createDiamonds);
+
+        let resizeTimeout;
+        window.addEventListener('resize', function() {
+            clearTimeout(resizeTimeout);
+            resizeTimeout = setTimeout(createDiamonds, 500);
+        });
+    </script>
+
+</body>
+</html>
