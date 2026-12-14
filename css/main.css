@@ -152,6 +152,8 @@ p {
     font-size: 17px;
     letter-spacing: 3px;
     clip-path: polygon(8px 0%, calc(100% - 8px) 0%, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0% calc(100% - 8px), 0% 8px);
+    display: block;
+    margin: 10px auto 0;
 }
 
 .reservation-btn::before {
@@ -165,7 +167,6 @@ p {
     transform: scale(1.02);
 }
 
-/* Contact button - made larger to match dropdown */
 .contact-btn {
     background: transparent;
     color: #d4c9b8;
@@ -188,40 +189,107 @@ p {
     border-color: rgba(180, 130, 80, 0.2);
 }
 
-/* Header with instant hide/show - no animation */
+.promo-btn {
+    flex-shrink: 0;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: rgba(90, 26, 26, 0.6);
+    color: #e6d4b0;
+    border: 1px solid rgba(180, 130, 80, 0.2);
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    clip-path: polygon(6px 0%, calc(100% - 6px) 0%, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0% calc(100% - 6px), 0% 6px);
+    font-family: "EB Garamond", serif;
+    white-space: nowrap;
+    min-width: 90px;
+    text-align: center;
+    position: relative;
+}
+
+.promo-btn::before {
+    content: '';
+    position: absolute;
+    top: 1px;
+    left: 1px;
+    right: 1px;
+    bottom: 1px;
+    clip-path: polygon(5px 0%, calc(100% - 5px) 0%, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0% calc(100% - 5px), 0% 5px);
+    background: transparent;
+    transition: all 0.4s ease;
+    pointer-events: none;
+}
+
+.promo-btn:hover {
+    background: rgba(120, 40, 40, 0.8);
+    border-color: rgba(180, 130, 80, 0.4);
+    transform: scale(1.02);
+}
+
 header {
-    padding: 20px 40px 0;
-    position: relative; /* Убираем fixed */
-    top: auto;
-    left: auto;
-    right: auto;
+    padding: 0 40px;
+    position: relative;
     z-index: 100;
     background: rgba(10, 8, 8, 0.92);
     backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(180, 130, 80,  0.3);
+    border-bottom: 1px solid rgba(180, 130, 80, 0.3);
     overflow: visible;
     height: 80px;
+    display: flex;
+    align-items: center;
 }
 
 .header-inner {
-    max-width: 1400px;
-    margin: 0 auto;
+    max-width: none;
+    margin: 0;
+    width: 100%;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 30px;
+    justify-content: flex-start;
+    gap: 28px;
     position: relative;
     z-index: 2;
 }
 
-.nav-left ul {
+.header-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    height: 80px;
+    margin-left: 0;
+    transition: opacity 0.3s ease;
+}
+
+.header-logo img {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+    filter: brightness(0.9) drop-shadow(0 0 8px rgba(180, 130, 80, 0.15));
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.header-logo:hover img {
+    filter: brightness(1.1) drop-shadow(0 0 14px rgba(220, 180, 110, 0.35));
+    transform: scale(1.04);
+}
+
+.nav-left {
+    flex-shrink: 0;
+}
+
+.nav-left ul,
+.nav-right ul {
     display: flex;
     list-style: none;
     gap: 28px;
     align-items: center;
 }
 
-.nav-left ul li a {
+.nav-left ul li a,
+.nav-right ul li a {
     font-family: "EB Garamond", serif;
     font-size: 16px;
     color: #a89880;
@@ -232,7 +300,8 @@ header {
     transition: color 0.3s ease;
 }
 
-.nav-left ul li a::after {
+.nav-left ul li a::after,
+.nav-right ul li a::after {
     content: '';
     position: absolute;
     bottom: 0;
@@ -243,11 +312,13 @@ header {
     transition: width 0.3s ease;
 }
 
-.nav-left ul li a:hover::after {
+.nav-left ul li a:hover::after,
+.nav-right ul li a:hover::after {
     width: 100%;
 }
 
-.nav-left ul li a:hover {
+.nav-left ul li a:hover,
+.nav-right ul li a:hover {
     color: #e6d4b0;
 }
 
@@ -265,59 +336,196 @@ header {
     display: flex;
     align-items: center;
     gap: 20px;
+    margin-left: auto;
 }
 
-.nav-right ul {
+.burger-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 210;
+    flex-shrink: 0;
+}
+
+.burger-line {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #d4c9b8;
+    border-radius: 1px;
+    transition: all 0.3s ease;
+}
+
+.burger-toggle:hover .burger-line {
+    background: #e6d4b0;
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+.burger-toggle.is-active .burger-line:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+}
+.burger-toggle.is-active .burger-line:nth-child(2) {
+    opacity: 0;
+}
+.burger-toggle.is-active .burger-line:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+}
+
+.side-menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(3px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+    z-index: 1000;
+}
+
+.side-menu-overlay.is-visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 300px;
+    max-width: 85vw;
+    background: rgba(10, 8, 8, 0.98);
+    border-right: 1px solid rgba(200, 180, 120, 0.25);
+    box-shadow: 10px 0 50px rgba(0, 0, 0, 0.7);
+    transform: translateX(-100%);
+    transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    z-index: 1010;
     display: flex;
-    list-style: none;
-    gap: 28px;
-    align-items: center;
+    flex-direction: column;
+    padding: 28px 26px 40px;
+    overflow-y: auto;
 }
 
-.nav-right ul li a {
+.side-menu.is-open {
+    transform: translateX(0);
+}
+
+.side-menu-close {
+    align-self: flex-end;
+    background: transparent;
+    border: none;
+    color: #d4c9b8;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+    margin-bottom: 20px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.side-menu-close:hover {
+    color: #e6d4b0;
+    transform: rotate(90deg);
+}
+
+.side-menu-brand {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 34px;
+}
+
+.side-menu-brand img {
+    height: 52px;
+    width: auto;
+    filter: brightness(0.9) drop-shadow(0 0 10px rgba(180, 130, 80, 0.2));
+}
+
+.side-menu-nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.side-menu-nav ul li a {
+    display: block;
     font-family: "EB Garamond", serif;
-    font-size: 16px;
-    color: #a89880;
+    font-size: 18px;
     letter-spacing: 2px;
     text-transform: uppercase;
-    position: relative;
-    padding-bottom: 4px;
-    transition: color 0.3s ease;
+    color: #a89880;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(180, 130, 80, 0.1);
+    transition: color 0.3s ease, padding-left 0.3s ease;
 }
 
-.nav-right ul li a::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0;
-    height: 1px;
-    background: #8a1a1a;
-    transition: width 0.3s ease;
+.side-menu-nav ul li a:hover,
+.side-menu-nav ul li a.active {
+    color: #e6d4b0;
+    padding-left: 8px;
 }
 
-.nav-right ul li a:hover::after {
-    width: 100%;
+.side-menu-nav ul li a.active {
+    color: #8a1a1a;
 }
 
-.nav-right ul li a:hover {
+.side-menu-contacts {
+    margin-top: auto;
+    padding-top: 34px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.side-contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.side-contact-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ab8662;
+}
+
+.side-contact-value {
+    font-size: 15px;
+    color: #d4c9b8;
+}
+
+.side-contact-value:hover {
     color: #e6d4b0;
 }
 
-/* Dropdown - уменьшенный размер, ярче, с отступами */
+.side-reservation-btn {
+    margin-top: 8px;
+    text-align: center;
+}
+
 .dropdown {
     position: relative;
 }
 
 .dropdown-content {
     position: absolute;
-    top: calc(100% + 10px); /* Уменьшаем отступ сверху */
+    top: calc(100% + 10px);
     right: 0;
-    min-width: 140px; /* Уменьшаем ширину (было 200px) */
-    max-width: 180px; /* Ограничиваем максимальную ширину */
+    min-width: 140px;
+    max-width: 180px;
     background: rgba(10, 8, 8, 0.98);
-    border: 1px solid rgba(200, 180, 120, 0.25); /* Ярче */
-    padding: 2px 0; /* Уменьшаем внутренние отступы */
+    border: 1px solid rgba(200, 180, 120, 0.25);
+    padding: 2px 0;
     opacity: 0;
     visibility: hidden;
     transform: translateY(-10px) rotate(-2deg);
@@ -336,7 +544,7 @@ header {
     right: 3px;
     bottom: 3px;
     clip-path: polygon(9px 0%, calc(100% - 9px) 0%, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0% calc(100% - 9px), 0% 9px);
-    border: 1px solid rgba(200, 180, 120, 0.15); /* Ярче */
+    border: 1px solid rgba(200, 180, 120, 0.15);
     pointer-events: none;
 }
 
@@ -346,16 +554,15 @@ header {
     transform: translateY(0) rotate(0deg);
 }
 
-/* Отдельные элементы с отступами */
 .dropdown-divider {
-    padding: 8px 16px; /* Уменьшаем отступы (было 12px 24px) */
+    padding: 8px 16px;
     display: flex;
     flex-direction: column;
     gap: 2px;
     transition: background 0.3s ease;
-    border-bottom: 1px solid rgba(200, 180, 120, 0.15); /* Ярче */
-    margin: 2px 6px; /* Добавляем отступы между секциями */
-    min-width: 140px; /* Уменьшаем минимальную ширину */
+    border-bottom: 1px solid rgba(200, 180, 120, 0.15);
+    margin: 2px 6px;
+    min-width: 140px;
 }
 
 .dropdown-divider:last-child {
@@ -364,29 +571,28 @@ header {
 }
 
 .dropdown-divider:hover {
-    background: rgba(200, 180, 120, 0.08); /* Ярче при наведении */
+    background: rgba(200, 180, 120, 0.08);
     border-color: rgba(200, 180, 120, 0.25);
 }
 
 .dropdown-label {
-    font-size: 9px; /* Уменьшаем (было 10px) */
-    color: #d2b79e; /* Ярче (было 6a5a4a) */
+    font-size: 9px;
+    color: #d2b79e;
     letter-spacing: 1.5px;
     text-transform: uppercase;
 }
 
 .dropdown-value {
-    font-size: 13px; /* Уменьшаем (было 15px) */
+    font-size: 13px;
     color: #d4c9b8;
     letter-spacing: 0.3px;
     transition: color 0.3s ease;
 }
 
 .dropdown-value:hover {
-    color: #c9b894; /* Ярче при наведении */
+    color: #c9b894;
 }
 
-/* Добавляем разделительную линию между элементами */
 .dropdown-divider:not(:last-child)::after {
     content: '';
     display: block;
@@ -394,34 +600,19 @@ header {
     border-bottom: 1px solid rgba(200, 180, 120, 0.08);
 }
 
-/* Иконка-разделитель */
-.dropdown-divider .icon {
-    color: rgba(200, 180, 120, 0.3);
-    font-size: 10px;
-    margin-right: 4px;
-}
-
-/* Анимация при наведении */
 .dropdown-divider:hover .dropdown-value {
     color: #e6d4b0;
     transform: translateX(3px);
     transition: all 0.3s ease;
 }
 
-/* Стиль для телефона */
-.dropdown-value.phone {
-    font-family: "EB Garamond", serif;
-    letter-spacing: 0.5px;
-}
-
-/* Hero section with logo overlay */
 .hero-section {
     position: relative;
-    min-height: 100vh;
+    min-height: 88vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    overflow: visible;
+    overflow: hidden;
     padding-top: 80px;
     margin-top: 0;
 }
@@ -453,19 +644,17 @@ header {
     box-shadow: inset 0 0 80px rgba(180, 130, 80, 0.03), 0 0 60px rgba(180, 130, 80, 0.05);
 }
 
-/* Logo overlapping hero and header */
 .logo-overlay {
     position: absolute;
-    top: -10px;
+    top: 80px;
     left: 50%;
     transform: translateX(-50%);
-    z-index:  9999;
+    z-index: 5;
     pointer-events: none;
-    margin-top: -35px;
 }
 
 .logo-overlay .img-logo {
-    width: 450px;
+    width: 380px;
     height: auto;
     display: block;
     filter: drop-shadow(0 0 30px rgba(180, 130, 80, 0.08));
@@ -481,14 +670,14 @@ header {
     position: relative;
     z-index: 1;
     text-align: center;
-    max-width: 750px;
-    padding: 40px 30px;
-    margin-top: 100px;
+    max-width: 650px;
+    padding: 30px 24px;
+    margin-top: 120px;
 }
 
 .hero-subtitle {
     font-family: "EB Garamond", serif;
-    font-size: 16px;
+    font-size: 15px;
     color: #a89880;
     letter-spacing: 6px;
     text-transform: uppercase;
@@ -503,7 +692,7 @@ header {
 
 .hero-title {
     font-family: "Uncial Antiqua", serif;
-    font-size: 72px;
+    font-size: 64px;
     color: #e6d4b0;
     letter-spacing: 8px;
     margin-bottom: 8px;
@@ -515,27 +704,11 @@ header {
     display: inline-block;
 }
 
-/* Red text for "Paradise of Heretics" */
-.hero-tagline {
-    font-family: "EB Garamond", serif;
-    font-size: 18px;
-    color: #e6d4b0;
-    letter-spacing: 6px;
-    margin-bottom: 20px;
-    font-weight: 400;
-    text-shadow: 0 0 20px rgba(0,0,0,0.3);
-    background: rgba(10, 8, 8, 0.3);
-    border-radius: 15px;
-    backdrop-filter: blur(2px);
-    padding: 8px 24px;
-    display: inline-block;
-}
-
 .hero-description {
-    font-size: 19px;
+    font-size: 18px;
     color: #c9b8a0;
-    margin-bottom: 35px;
-    max-width: 550px;
+    margin-bottom: 30px;
+    max-width: 520px;
     margin-left: auto;
     margin-right: auto;
     text-shadow: 0 0 20px rgba(0,0,0,0.5);
@@ -545,7 +718,6 @@ header {
     padding: 8px 24px;
 }
 
-/* Navigation blocks */
 .nav-blocks-section {
     padding: 60px 0;
     background: rgba(10, 8, 8, 0.3);
@@ -566,20 +738,18 @@ header {
     min-width: 180px;
     max-width: 230px;
     padding: 30px 20px 25px;
-    background: rgba(20, 16, 16, 0.5);
     border: none;
     transition: all 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     text-align: center;
     cursor: pointer;
     position: relative;
-    /* Добавляем фон, чтобы рамка была видна */
     background-color: rgba(20, 16, 16, 0.5);
 }
 
 .block::before {
     content: '';
     position: absolute;
-    top: -5px; /* Небольшой отступ, чтобы рамка не обрезалась */
+    top: -5px;
     left: -5px;
     right: -5px;
     bottom: -5px;
@@ -588,12 +758,11 @@ header {
     background-repeat: no-repeat;
     background-position: center;
     pointer-events: none;
-    z-index: 10; /* Увеличиваем z-index */
-    opacity: 1; /* Делаем полностью видимой */
+    z-index: 10;
+    opacity: 1;
     transition: opacity 0.3s ease;
 }
 
-/* Убедитесь, что содержимое блока выше рамки */
 .block a {
     display: flex;
     flex-direction: column;
@@ -601,7 +770,8 @@ header {
     gap: 14px;
     color: #d4c9b8;
     position: relative;
-    z-index: 20; /* Выше чем у ::before */
+    z-index: 20;
+    cursor: pointer;
 }
 
 .block:hover {
@@ -632,6 +802,7 @@ header {
     transition: color 0.3s ease;
 }
 
+.block a:hover .block-title,
 .block:hover .block-title {
     color: #c9b894;
 }
@@ -656,10 +827,12 @@ header {
     transition: width 0.4s ease;
 }
 
+.block a:hover .block-link,
 .block:hover .block-link {
     color: #d4c9b8;
 }
 
+.block a:hover .block-link::after,
 .block:hover .block-link::after {
     width: 100%;
 }
@@ -670,11 +843,12 @@ header {
     background: linear-gradient(
         90deg,
         transparent 0%,
-        rgba(180, 130, 80, 0.08) 20%,
-        rgba(180, 130, 80, 0.15) 50%,
-        rgba(180, 130, 80, 0.08) 80%,
+        rgba(190, 145, 90, 0.12) 20%,
+        rgba(210, 175, 115, 0.40) 50%,
+        rgba(190, 145, 90, 0.12) 80%,
         transparent 100%
     );
+    box-shadow: 0 0 11px rgba(210, 175, 110, 0.24);
     margin: 0;
 }
 
@@ -895,9 +1069,19 @@ input[type="number"] {
     letter-spacing: 0.3px;
 }
 
-.reservation-btn {
-    display: block;
-    margin: 10px auto 0;
+.promo-group {
+    margin-bottom: 6px;
+}
+
+.promo-wrapper {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.promo-wrapper input[type="text"] {
+    flex: 1;
+    min-width: 0;
 }
 
 .map-section {
@@ -977,14 +1161,14 @@ input[type="number"] {
     z-index: 1;
 }
 
-.footer {
+footer {
     padding: 10px 10px 5px;
     background: rgba(10, 8, 8, 0.95);
     min-height: auto;
 }
 
 .footer-content {
-    max-width: 1250px; /* Увеличиваем ширину (было 900px) */
+    max-width: 1250px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
@@ -998,13 +1182,13 @@ input[type="number"] {
     min-width: 180px;
     display: flex;
     flex-direction: column;
-    gap: 10px; /* Уменьшаем расстояние между блоками (было 18px) */
+    gap: 10px;
 }
 
 .footer-info {
     display: flex;
     flex-direction: column;
-    gap: 1px; /* Уменьшаем расстояние между заголовком и значением */
+    gap: 1px;
 }
 
 .section-title {
@@ -1022,12 +1206,12 @@ input[type="number"] {
     font-size: 15px;
     color: #c9b8a0;
     letter-spacing: 0.5px;
-    line-height: 1.2; /* Уменьшаем межстрочный интервал */
+    line-height: 1.2;
 }
 
 .section-value span {
     display: block;
-    line-height: 1.4; /* Уменьшаем межстрочный интервал для строк времени */
+    line-height: 1.4;
 }
 
 .footer-center {
@@ -1037,9 +1221,8 @@ input[type="number"] {
     align-items: center;
 }
 
-/* Увеличиваем логотип в 4 раза (было 336px) */
 .footer-logo {
-    width: 300px; /* Увеличиваем размер (было 336px) */
+    width: 110px;
     height: auto;
     filter: drop-shadow(0 0 30px rgba(180, 130, 80, 0.03));
     transition: filter 0.3s ease;
@@ -1066,7 +1249,7 @@ input[type="number"] {
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: 4px 0; /* Уменьшаем отступы между ссылками (было 6px) */
+    padding: 4px 0;
     transition: all 0.3s ease;
 }
 
@@ -1080,10 +1263,9 @@ input[type="number"] {
     opacity: 0.8;
 }
 
-/* Увеличиваем размер текста ссылок */
 .footer-links li a {
     font-family: "EB Garamond", serif;
-    font-size: 17px; /* Увеличиваем размер (было 15px) */
+    font-size: 17px;
     color: #8a7a6a;
     letter-spacing: 0.5px;
     transition: color 0.3s ease;
@@ -1097,7 +1279,7 @@ input[type="number"] {
     text-align: center;
     bottom: 15px;
     padding-top: 15px;
-    margin-top: -30px; /* Отрицательный отступ, чтобы подняться выше */
+    margin-top: 0px;
     border-top: 1px solid rgba(180, 130, 80, 0.04);
     font-family: "EB Garamond", serif;
     font-size: 12px;
@@ -1107,857 +1289,12 @@ input[type="number"] {
     margin-left: auto;
     margin-right: auto;
     position: relative;
-    z-index: 2; /* Чтобы быть поверх моно-логотипа */
-}
-
-#diamonds-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: 0;
-    overflow: hidden;
-}
-
-.diamond {
-    position: absolute;
-    width: 6px;
-    height: 6px;
-    background: rgba(180, 130, 80, 0.02);
-    border: 1px solid rgba(180, 130, 80, 0.03);
-    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
-    animation: fall linear infinite;
-}
-
-@keyframes fall {
-    0% {
-        transform: translateY(-50px) rotate(0deg);
-        opacity: 0;
-    }
-    10% {
-        opacity: 0.3;
-    }
-    90% {
-        opacity: 0.3;
-    }
-    100% {
-        transform: translateY(calc(100vh + 50px)) rotate(360deg);
-        opacity: 0;
-    }
-}
-
-/* ===== МОБИЛЬНАЯ АДАПТАЦИЯ ===== */
-
-/* Планшеты и маленькие ноутбуки */
-@media (max-width: 1200px) {
-    .container-tranding {
-        padding: 0 40px;
-    }
-    .block {
-        min-width: 160px;
-        max-width: 200px;
-        padding: 25px 15px 20px;
-    }
-    .block img {
-        width: 140px;
-        height: 140px;
-    }
-    .hero-title {
-        font-size: 56px;
-    }
-    .logo-overlay .img-logo {
-        width: 380px;
-    }
-    .footer-logo {
-        width: 250px;
-    }
-    .footer-content {
-        max-width: 1100px;
-        gap: 25px;
-    }
-}
-
-/* Планшеты (горизонтальная ориентация) */
-@media (max-width: 992px) {
-    header {
-        height: 70px;
-        padding: 12px 20px 0;
-    }
-    .header-inner {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
-    }
-    .nav-left ul {
-        gap: 12px;
-    }
-    .nav-left ul li a {
-        font-size: 13px;
-        letter-spacing: 1.5px;
-    }
-    .nav-right ul {
-        gap: 12px;
-    }
-    .nav-right ul li a {
-        font-size: 13px;
-        letter-spacing: 1.5px;
-    }
-    .contact-btn {
-        padding: 8px 18px;
-        font-size: 13px;
-        min-width: 90px;
-    }
-    .reservation-nav-btn {
-        padding: 8px 18px;
-        font-size: 13px;
-    }
-    
-    .hero-section {
-        padding-top: 70px;
-        min-height: 90vh;
-    }
-    .hero-content {
-        margin-top: 70px;
-        padding: 30px 20px;
-    }
-    .hero-title {
-        font-size: 44px;
-        letter-spacing: 6px;
-        padding: 6px 18px;
-    }
-    .hero-subtitle {
-        font-size: 14px;
-        letter-spacing: 4px;
-        padding: 6px 18px;
-    }
-    .hero-tagline {
-        font-size: 16px;
-        letter-spacing: 4px;
-        padding: 6px 18px;
-    }
-    .hero-description {
-        font-size: 17px;
-        padding: 6px 18px;
-        max-width: 450px;
-    }
-    .hero-btn {
-        padding: 14px 36px;
-        font-size: 16px;
-    }
-    
-    .logo-overlay .img-logo {
-        width: 300px;
-    }
-    .logo-overlay {
-        margin-top: -25px;
-    }
-    
-    .container-tranding {
-        padding: 0 30px;
-        gap: 20px;
-    }
-    .block {
-        min-width: 140px;
-        max-width: 170px;
-        padding: 20px 12px 16px;
-    }
-    .block img {
-        width: 120px;
-        height: 120px;
-    }
-    .block-title {
-        font-size: 17px;
-        letter-spacing: 2px;
-    }
-    .block-link {
-        font-size: 12px;
-    }
-    
-    .map-wrapper {
-        height: 320px;
-    }
-    
-    .footer-content {
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        max-width: 600px;
-    }
-    .footer-left {
-        align-items: center;
-        text-align: center;
-    }
-    .footer-right {
-        justify-content: center;
-    }
-    .footer-links li {
-        justify-content: center;
-    }
-    .footer-logo {
-        width: 200px;
-    }
-    .footer-copyright {
-        margin-top: -20px;
-        padding-top: 12px;
-        font-size: 11px;
-    }
-    
-    .dropdown-content {
-        min-width: 180px;
-        max-width: 200px;
-    }
-    .dropdown-divider {
-        padding: 6px 14px;
-        margin: 2px 4px;
-        min-width: 120px;
-    }
-    .dropdown-value {
-        font-size: 13px;
-    }
-    .dropdown-label {
-        font-size: 9px;
-    }
-    
-    .reservation-section {
-        padding: 40px 30px 50px;
-    }
-    .reservation-header h3 {
-        font-size: 28px;
-        letter-spacing: 4px;
-    }
-    .reservation-form {
-        max-width: 600px;
-    }
-}
-
-/* Мобильные устройства (горизонтальная и вертикальная) */
-@media (max-width: 768px) {
-    header {
-        padding: 8px 12px 0;
-        height: 56px;
-    }
-    .header-inner {
-        gap: 6px;
-    }
-    .nav-left ul {
-        gap: 8px;
-    }
-    .nav-left ul li a {
-        font-size: 10px;
-        letter-spacing: 1px;
-    }
-    .nav-right ul {
-        gap: 8px;
-    }
-    .nav-right ul li a {
-        font-size: 10px;
-        letter-spacing: 1px;
-    }
-    .contact-btn {
-        font-size: 10px;
-        padding: 5px 12px;
-        min-width: 70px;
-        clip-path: polygon(4px 0%, calc(100% - 4px) 0%, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 0% calc(100% - 4px), 0% 4px);
-    }
-    .reservation-nav-btn {
-        font-size: 10px;
-        padding: 5px 12px;
-        clip-path: polygon(4px 0%, calc(100% - 4px) 0%, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 0% calc(100% - 4px), 0% 4px);
-    }
-    .reservation-nav-btn::after {
-        font-size: 8px;
-        top: -3px;
-        right: 5px;
-    }
-    
-    .hero-section {
-        min-height: 85vh;
-        padding-top: 56px;
-    }
-    .hero-content {
-        padding: 20px 15px;
-        margin-top: 50px;
-        max-width: 100%;
-    }
-    .hero-title {
-        font-size: 30px;
-        letter-spacing: 4px;
-        padding: 5px 14px;
-        border-radius: 12px;
-    }
-    .hero-subtitle {
-        font-size: 12px;
-        letter-spacing: 3px;
-        padding: 5px 14px;
-        border-radius: 12px;
-    }
-    .hero-tagline {
-        font-size: 14px;
-        letter-spacing: 3px;
-        padding: 5px 14px;
-        border-radius: 12px;
-    }
-    .hero-description {
-        font-size: 15px;
-        padding: 5px 14px;
-        max-width: 100%;
-        border-radius: 12px;
-    }
-    .hero-btn {
-        padding: 12px 28px;
-        font-size: 14px;
-        clip-path: polygon(8px 0%, calc(100% - 8px) 0%, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0% calc(100% - 8px), 0% 8px);
-    }
-    
-    .logo-overlay .img-logo {
-        width: 220px;
-    }
-    .logo-overlay {
-        margin-top: -18px;
-        top: -5px;
-    }
-    
-    .nav-blocks-section {
-        padding: 40px 0;
-    }
-    .container-tranding {
-        padding: 0 15px;
-        gap: 15px;
-    }
-    .block {
-        min-width: 120px;
-        max-width: 140px;
-        padding: 18px 10px 14px;
-    }
-    .block img {
-        width: 100px;
-        height: 100px;
-    }
-    .block-title {
-        font-size: 15px;
-        letter-spacing: 1.5px;
-    }
-    .block-link {
-        font-size: 11px;
-    }
-    .block::before {
-        top: -3px;
-        left: -3px;
-        right: -3px;
-        bottom: -3px;
-    }
-    
-    .section-divider {
-        height: 1px;
-    }
-    
-    .reservation-section {
-        padding: 30px 15px 40px;
-    }
-    .reservation-header {
-        margin-bottom: 30px;
-    }
-    .reservation-header h3 {
-        font-size: 24px;
-        letter-spacing: 3px;
-    }
-    .reservation-subtitle {
-        font-size: 14px;
-        letter-spacing: 1.5px;
-    }
-    .form-row {
-        flex-direction: column;
-        gap: 10px;
-    }
-    .form-group {
-        min-width: 100%;
-    }
-    input, select, textarea {
-        padding: 12px 14px;
-        font-size: 14px;
-    }
-    label {
-        font-size: 12px;
-        letter-spacing: 1.5px;
-    }
-    .duration-control {
-        padding: 15px 16px;
-    }
-    .extra-hours {
-        gap: 6px;
-    }
-    .extra-hours label {
-        font-size: 12px;
-        padding: 4px 10px;
-    }
-    .reservation-btn {
-        width: 100%;
-        padding: 12px 28px;
-        font-size: 15px;
-    }
-    .terms-checkbox label {
-        font-size: 14px;
-    }
-    .terms-text {
-        font-size: 12px;
-        padding-left: 20px;
-    }
-    
-    .map-section {
-        padding: 30px 15px 40px;
-    }
-    .map-header h3 {
-        font-size: 24px;
-        letter-spacing: 3px;
-    }
-    .map-subtitle {
-        font-size: 14px;
-        letter-spacing: 1.5px;
-    }
-    .map-wrapper {
-        height: 240px;
-        clip-path: polygon(6px 0%, calc(100% - 6px) 0%, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0% calc(100% - 6px), 0% 6px);
-    }
-    
-    .footer {
-        padding: 15px 15px 5px;
-    }
-    .footer-content {
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
-        max-width: 100%;
-    }
-    .footer-left {
-        align-items: center;
-        text-align: center;
-        min-width: 100%;
-        gap: 8px;
-    }
-    .footer-right {
-        justify-content: center;
-        min-width: 100%;
-    }
-    .footer-links li {
-        justify-content: center;
-        padding: 3px 0;
-    }
-    .footer-links li a {
-        font-size: 14px;
-    }
-    .bullet {
-        font-size: 12px;
-    }
-    .footer-logo {
-        width: 150px;
-    }
-    .section-title {
-        font-size: 10px;
-    }
-    .section-value {
-        font-size: 13px;
-        line-height: 1.3;
-    }
-    .footer-copyright {
-        font-size: 10px;
-        padding-top: 10px;
-        margin-top: -15px;
-        letter-spacing: 1.5px;
-    }
-    
-    .dropdown-content {
-        min-width: 160px;
-        max-width: 180px;
-        right: -5px;
-        padding: 3px 0;
-        top: calc(100% + 8px);
-    }
-    .dropdown-divider {
-        padding: 6px 12px;
-        margin: 2px 4px;
-        min-width: 100px;
-    }
-    .dropdown-value {
-        font-size: 12px;
-    }
-    .dropdown-label {
-        font-size: 8px;
-        letter-spacing: 1px;
-    }
-}
-
-/* Маленькие мобильные устройства */
-@media (max-width: 480px) {
-    header {
-        height: 50px;
-        padding: 6px 8px 0;
-    }
-    .nav-left ul {
-        gap: 5px;
-    }
-    .nav-left ul li a {
-        font-size: 8px;
-        letter-spacing: 0.5px;
-    }
-    .nav-right ul {
-        gap: 5px;
-    }
-    .nav-right ul li a {
-        font-size: 8px;
-        letter-spacing: 0.5px;
-    }
-    .contact-btn {
-        font-size: 8px;
-        padding: 3px 8px;
-        min-width: 50px;
-        clip-path: polygon(3px 0%, calc(100% - 3px) 0%, 100% 3px, 100% calc(100% - 3px), calc(100% - 3px) 100%, 3px 100%, 0% calc(100% - 3px), 0% 3px);
-    }
-    .reservation-nav-btn {
-        font-size: 8px;
-        padding: 3px 8px;
-        clip-path: polygon(3px 0%, calc(100% - 3px) 0%, 100% 3px, 100% calc(100% - 3px), calc(100% - 3px) 100%, 3px 100%, 0% calc(100% - 3px), 0% 3px);
-    }
-    .reservation-nav-btn::after {
-        display: none;
-    }
-    
-    .hero-section {
-        min-height: 80vh;
-        padding-top: 50px;
-    }
-    .hero-content {
-        padding: 15px 12px;
-        margin-top: 40px;
-    }
-    .hero-title {
-        font-size: 24px;
-        letter-spacing: 2px;
-        padding: 4px 12px;
-        border-radius: 10px;
-    }
-    .hero-subtitle {
-        font-size: 10px;
-        letter-spacing: 2px;
-        padding: 4px 12px;
-        border-radius: 10px;
-    }
-    .hero-tagline {
-        font-size: 12px;
-        letter-spacing: 2px;
-        padding: 4px 12px;
-        border-radius: 10px;
-    }
-    .hero-description {
-        font-size: 13px;
-        padding: 4px 12px;
-        border-radius: 10px;
-    }
-    .hero-btn {
-        padding: 10px 24px;
-        font-size: 13px;
-        clip-path: polygon(6px 0%, calc(100% - 6px) 0%, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0% calc(100% - 6px), 0% 6px);
-    }
-    
-    .hero-background::after {
-        border-width: 2px;
-        box-shadow: inset 0 0 40px rgba(180, 130, 80, 0.03), 0 0 30px rgba(180, 130, 80, 0.05);
-    }
-    
-    .logo-overlay .img-logo {
-        width: 160px;
-    }
-    .logo-overlay {
-        margin-top: -12px;
-        top: -3px;
-    }
-    
-    .nav-blocks-section {
-        padding: 30px 0;
-    }
-    .container-tranding {
-        padding: 0 12px;
-        gap: 12px;
-        flex-direction: column;
-        align-items: center;
-    }
-    .block {
-        min-width: 100%;
-        max-width: 260px;
-        padding: 16px 12px 14px;
-    }
-    .block img {
-        width: 80px;
-        height: 80px;
-    }
-    .block-title {
-        font-size: 14px;
-        letter-spacing: 1.5px;
-    }
-    .block-link {
-        font-size: 11px;
-    }
-    .block::before {
-        top: -2px;
-        left: -2px;
-        right: -2px;
-        bottom: -2px;
-    }
-    
-    .reservation-section {
-        padding: 25px 12px 30px;
-    }
-    .reservation-header h3 {
-        font-size: 20px;
-        letter-spacing: 2px;
-    }
-    .reservation-subtitle {
-        font-size: 12px;
-        letter-spacing: 1px;
-    }
-    input, select, textarea {
-        padding: 10px 12px;
-        font-size: 13px;
-    }
-    .duration-control {
-        padding: 12px 12px;
-    }
-    .extra-hours label {
-        font-size: 11px;
-        padding: 3px 8px;
-    }
-    .reservation-btn {
-        padding: 10px 24px;
-        font-size: 13px;
-    }
-    .terms-checkbox label {
-        font-size: 12px;
-    }
-    .terms-text {
-        font-size: 11px;
-        padding-left: 16px;
-    }
-    
-    .map-section {
-        padding: 25px 12px 30px;
-    }
-    .map-header h3 {
-        font-size: 20px;
-        letter-spacing: 2px;
-    }
-    .map-subtitle {
-        font-size: 12px;
-        letter-spacing: 1px;
-    }
-    .map-wrapper {
-        height: 200px;
-        clip-path: polygon(4px 0%, calc(100% - 4px) 0%, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 0% calc(100% - 4px), 0% 4px);
-    }
-    
-    .footer {
-        padding: 12px 10px 5px;
-    }
-    .footer-content {
-        gap: 12px;
-    }
-    .footer-left {
-        gap: 6px;
-    }
-    .footer-links li {
-        padding: 2px 0;
-    }
-    .footer-links li a {
-        font-size: 12px;
-    }
-    .bullet {
-        font-size: 10px;
-    }
-    .footer-logo {
-        width: 120px;
-    }
-    .section-title {
-        font-size: 9px;
-        letter-spacing: 2px;
-    }
-    .section-value {
-        font-size: 12px;
-    }
-    .footer-copyright {
-        font-size: 9px;
-        padding-top: 8px;
-        margin-top: -12px;
-        letter-spacing: 1px;
-    }
-    
-    .dropdown-content {
-        min-width: 140px;
-        max-width: 160px;
-        right: -3px;
-        padding: 2px 0;
-        top: calc(100% + 6px);
-        clip-path: polygon(8px 0%, calc(100% - 8px) 0%, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0% calc(100% - 8px), 0% 8px);
-    }
-    .dropdown-divider {
-        padding: 4px 10px;
-        margin: 1px 3px;
-        min-width: 80px;
-    }
-    .dropdown-value {
-        font-size: 11px;
-    }
-    .dropdown-label {
-        font-size: 7px;
-        letter-spacing: 0.5px;
-    }
-    .dropdown-content::before {
-        clip-path: polygon(6px 0%, calc(100% - 6px) 0%, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0% calc(100% - 6px), 0% 6px);
-    }
-}
-
-/* Очень маленькие экраны */
-@media (max-width: 360px) {
-    header {
-        height: 44px;
-        padding: 4px 6px 0;
-    }
-    .nav-left ul {
-        gap: 3px;
-    }
-    .nav-left ul li a {
-        font-size: 7px;
-        letter-spacing: 0px;
-    }
-    .nav-right ul {
-        gap: 3px;
-    }
-    .nav-right ul li a {
-        font-size: 7px;
-        letter-spacing: 0px;
-    }
-    .contact-btn {
-        font-size: 7px;
-        padding: 2px 6px;
-        min-width: 40px;
-    }
-    .reservation-nav-btn {
-        font-size: 7px;
-        padding: 2px 6px;
-    }
-    
-    .hero-section {
-        padding-top: 44px;
-    }
-    .hero-title {
-        font-size: 20px;
-        letter-spacing: 1.5px;
-        padding: 3px 10px;
-    }
-    .hero-subtitle {
-        font-size: 9px;
-        letter-spacing: 1.5px;
-        padding: 3px 10px;
-    }
-    .hero-tagline {
-        font-size: 11px;
-        letter-spacing: 1.5px;
-        padding: 3px 10px;
-    }
-    .hero-description {
-        font-size: 12px;
-        padding: 3px 10px;
-    }
-    .hero-btn {
-        padding: 8px 20px;
-        font-size: 12px;
-    }
-    
-    .logo-overlay .img-logo {
-        width: 140px;
-    }
-    .logo-overlay {
-        margin-top: -10px;
-    }
-    
-    .block {
-        padding: 14px 10px 12px;
-        max-width: 220px;
-    }
-    .block img {
-        width: 70px;
-        height: 70px;
-    }
-    .block-title {
-        font-size: 13px;
-    }
-    
-    .footer-logo {
-        width: 100px;
-    }
-    .footer-links li a {
-        font-size: 11px;
-    }
-    .footer-copyright {
-        font-size: 8px;
-    }
-}
-
-.promo-group {
-    margin-bottom: 6px;
-}
-
-.promo-wrapper {
-    display: flex;
-    gap: 12px;
-    align-items: center;
-}
-
-.promo-wrapper input[type="text"] {
-    flex: 1;
-    min-width: 0;
-}
-
-.promo-btn {
-    flex-shrink: 0;
-    padding: 12px 24px;
-    font-size: 15px;
-    font-weight: 600;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    background: rgba(90, 26, 26, 0.6);
-    color: #e6d4b0;
-    border: 1px solid rgba(180, 130, 80, 0.2);
-    cursor: pointer;
-    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    clip-path: polygon(6px 0%, calc(100% - 6px) 0%, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0% calc(100% - 6px), 0% 6px);
-    font-family: "EB Garamond", serif;
-    white-space: nowrap;
-    min-width: 90px;
-    text-align: center;
-}
-
-.promo-btn::before {
-    content: '';
-    position: absolute;
-    top: 1px;
-    left: 1px;
-    right: 1px;
-    bottom: 1px;
-    clip-path: polygon(5px 0%, calc(100% - 5px) 0%, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0% calc(100% - 5px), 0% 5px);
-    background: transparent;
-    transition: all 0.4s ease;
-    pointer-events: none;
-}
-
-.promo-btn:hover {
-    background: rgba(120, 40, 40, 0.8);
-    border-color: rgba(180, 130, 80, 0.4);
-    transform: scale(1.02);
+    z-index: 2;
 }
 
 .bell-btn {
     position: fixed;
-    bottom:30px;
+    bottom: 30px;
     right: 20px;
     width: 80px;
     height: 80px;
@@ -1980,15 +1317,544 @@ input[type="number"] {
     transform: scale(1.05);
 }
 
-.menu_body {
-    background: url(../img/Menu_back.png);
-    background-attachment: fixed;
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
-    min-height: 100px;
-    font-family: "EB Garamond", serif;
-    background-color: #0a0808;
-    color: #d4c9b8;
-    line-height: 1.6;
+@media (max-width: 1024px) {
+    header {
+        height: 72px;
+        padding: 0 24px;
+    }
+
+    .header-inner {
+        justify-content: space-between;
+        gap: 16px;
+        position: relative;
+    }
+
+    .burger-toggle {
+        display: flex;
+        order: 1;
+        position: relative;
+        z-index: 120;
+    }
+
+    .header-logo {
+        order: 2;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 72px;
+        pointer-events: none;
+    }
+
+    .header-logo img {
+        height: 50px;
+        pointer-events: auto;
+    }
+
+    .nav-left,
+    .nav-right {
+        display: none;
+    }
+
+    .logo-overlay {
+        display: none;
+    }
+
+    .hero-section {
+        min-height: 80vh;
+        padding-top: 72px;
+    }
+
+    .hero-content {
+        margin-top: 0;
+        max-width: 600px;
+    }
+
+    .hero-title {
+        font-size: 52px;
+        letter-spacing: 6px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .container-tranding {
+        padding: 0 40px;
+        gap: 24px;
+    }
+
+    .block {
+        min-width: 160px;
+        max-width: 210px;
+    }
+
+    .block img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .reservation-section,
+    .map-section {
+        padding: 50px 24px 60px;
+    }
+
+    .reservation-header h3,
+    .map-header h3 {
+        font-size: 28px;
+        letter-spacing: 4px;
+    }
+
+    .map-wrapper {
+        height: 360px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        height: 64px;
+        padding: 0 18px;
+    }
+
+    .header-logo {
+        height: 64px;
+    }
+
+    .header-logo img {
+        height: 42px;
+    }
+
+    .burger-toggle {
+        width: 26px;
+        height: 19px;
+    }
+
+    .burger-toggle.is-active .burger-line:nth-child(1) {
+        transform: translateY(8.5px) rotate(45deg);
+    }
+    .burger-toggle.is-active .burger-line:nth-child(3) {
+        transform: translateY(-8.5px) rotate(-45deg);
+    }
+
+    .hero-section {
+        min-height: 75vh;
+        padding-top: 64px;
+    }
+
+    .hero-content {
+        padding: 24px 18px;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+        letter-spacing: 4px;
+        padding: 6px 16px;
+    }
+
+    .hero-title {
+        font-size: 38px;
+        letter-spacing: 4px;
+        padding: 6px 16px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        padding: 6px 16px;
+        margin-bottom: 26px;
+    }
+
+    .hero-btn {
+        padding: 12px 32px;
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+
+    .nav-blocks-section {
+        padding: 40px 0;
+    }
+
+    .container-tranding {
+        padding: 0 16px;
+        gap: 16px;
+        justify-content: center;
+    }
+
+    .block {
+        flex: 0 0 calc(50% - 8px);
+        min-width: 0;
+        max-width: none;
+        padding: 20px 10px;
+    }
+
+    .block img {
+        width: 100%;
+        max-width: 120px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: contain;
+    }
+
+    .block-title {
+        font-size: 16px;
+        letter-spacing: 2px;
+    }
+
+    .block-link {
+        font-size: 12px;
+    }
+
+    .reservation-section,
+    .map-section {
+        padding: 40px 16px 50px;
+    }
+
+    .reservation-header {
+        margin-bottom: 30px;
+    }
+
+    .reservation-header h3,
+    .map-header h3 {
+        font-size: 22px;
+        letter-spacing: 3px;
+    }
+
+    .reservation-subtitle,
+    .map-subtitle {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 14px;
+    }
+
+    .form-group {
+        min-width: 100%;
+    }
+
+    .duration-control {
+        padding: 14px 16px;
+    }
+
+    .extra-hours {
+        gap: 8px;
+    }
+
+    .extra-hours label {
+        padding: 5px 12px;
+        font-size: 13px;
+    }
+
+    .terms-text {
+        padding-left: 0;
+    }
+
+    .map-wrapper {
+        height: 280px;
+    }
+
+    footer {
+        padding: 14px 10px 5px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .footer-left {
+        align-items: center;
+        text-align: center;
+        min-width: 100%;
+        gap: 6px;
+    }
+
+    .footer-info {
+        align-items: center;
+    }
+
+    .section-title {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .section-value {
+        font-size: 12px;
+        line-height: 1.3;
+    }
+
+    .footer-right {
+        justify-content: center;
+        min-width: 100%;
+    }
+
+    .footer-links li {
+        justify-content: center;
+        padding: 2px 0;
+    }
+
+    .footer-links li a {
+        font-size: 12px;
+    }
+
+    .bullet {
+        font-size: 10px;
+    }
+
+    .footer-center {
+        padding: 0;
+    }
+
+    .footer-logo {
+        width: 140px;
+        max-width: 60vw;
+        height: auto;
+    }
+
+    .footer-copyright {
+        font-size: 9px;
+        padding-top: 30px;
+        margin-top: 0;
+        letter-spacing: 1px;
+        line-height: 1.4;
+    }
+
+    .bell-btn {
+        width: 60px;
+        height: 60px;
+        bottom: 18px;
+        right: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        height: 58px;
+        padding: 0 14px;
+    }
+
+    .header-logo {
+        height: 58px;
+    }
+
+    .header-logo img {
+        height: 36px;
+    }
+
+    .burger-toggle {
+        width: 24px;
+        height: 17px;
+    }
+
+    .burger-toggle.is-active .burger-line:nth-child(1) {
+        transform: translateY(7.5px) rotate(45deg);
+    }
+    .burger-toggle.is-active .burger-line:nth-child(3) {
+        transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+    .hero-section {
+        min-height: 70vh;
+    }
+
+    .hero-title {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .container-tranding {
+        gap: 12px;
+    }
+
+    .block {
+        flex: 0 0 calc(50% - 6px);
+        padding: 16px 8px;
+    }
+
+    .block img {
+        max-width: 100px;
+    }
+
+    .block-title {
+        font-size: 14px;
+        letter-spacing: 1.5px;
+    }
+
+    .block-link {
+        font-size: 11px;
+    }
+
+    .reservation-header h3,
+    .map-header h3 {
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    .side-menu {
+        width: 100%;
+        max-width: 100%;
+        padding: 22px 20px 32px;
+    }
+
+    .side-menu-nav ul li a {
+        font-size: 17px;
+        padding: 9px 0;
+    }
+
+    .map-wrapper {
+        height: 240px;
+    }
+
+    .bell-btn {
+        width: 52px;
+        height: 52px;
+        bottom: 14px;
+        right: 10px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .container-tranding {
+        padding: 0 50px;
+        gap: 24px;
+    }
+
+    .block {
+        min-width: 170px;
+        max-width: 220px;
+    }
+
+    .hero-title {
+        font-size: 56px;
+        letter-spacing: 7px;
+    }
+
+    .hero-description {
+        font-size: 17px;
+    }
+
+    .reservation-section,
+    .map-section {
+        padding: 55px 30px 65px;
+    }
+
+    .reservation-header h3,
+    .map-header h3 {
+        font-size: 30px;
+        letter-spacing: 5px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        height: 58px;
+        padding: 0 14px;
+    }
+
+    .header-logo {
+        height: 58px;
+    }
+
+    .header-logo img {
+        height: 36px;
+    }
+
+    .burger-toggle {
+        width: 24px;
+        height: 17px;
+    }
+
+    .burger-toggle.is-active .burger-line:nth-child(1) {
+        transform: translateY(7.5px) rotate(45deg);
+    }
+    .burger-toggle.is-active .burger-line:nth-child(3) {
+        transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+    .side-menu {
+        width: 100%;
+        max-width: 100%;
+        padding: 22px 20px 32px;
+    }
+
+    .side-menu-nav ul li a {
+        font-size: 17px;
+        padding: 9px 0;
+    }
+
+    .hero-section {
+        min-height: 68vh;
+        padding-top: 58px;
+    }
+
+    .hero-content {
+        padding: 20px 14px;
+    }
+
+    .hero-title {
+        font-size: 32px;
+        letter-spacing: 3px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        margin-bottom: 22px;
+    }
+
+    .container-tranding {
+        padding: 0 12px;
+        gap: 12px;
+    }
+
+    .block {
+        flex: 0 0 calc(50% - 6px);
+        padding: 16px 8px;
+    }
+
+    .block img {
+        max-width: 110px;
+    }
+
+    .block-title {
+        font-size: 15px;
+        letter-spacing: 1.5px;
+    }
+
+    .block-link {
+        font-size: 11.5px;
+    }
+
+    .reservation-section,
+    .map-section {
+        padding: 40px 14px 50px;
+    }
+
+    .reservation-header h3,
+    .map-header h3 {
+        font-size: 20px;
+        letter-spacing: 3px;
+    }
+
+    .reservation-subtitle,
+    .map-subtitle {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .map-wrapper {
+        height: 240px;
+    }
+
+    .bell-btn {
+        width: 52px;
+        height: 52px;
+        bottom: 14px;
+        right: 10px;
+    }
 }
