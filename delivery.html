@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverie Hall — Delivery</title>
+    <link rel="stylesheet" href="css/delivery.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <button class="burger-toggle" id="burgerToggle" aria-label="Open menu" aria-expanded="false" aria-controls="sideMenu">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+
+            <a href="index.html" class="header-logo">
+                <img src="img/Mono.png" alt="Reverie Hall">
+            </a>
+
+            <nav class="nav-left">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="interior.html">Interior</a></li>
+                    <li><a href="#" class="active">Delivery</a></li>
+                    <li><a href="news.html">News</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <ul>
+                    <li><a href="reviews.html">Reviews</a></li>
+                </ul>
+                <div class="dropdown">
+                    <button class="btn contact-btn dropdown-toggle">Contact</button>
+                    <div class="dropdown-content">
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Phone</span>
+                            <a href="tel:+79658194210" class="dropdown-value">+7 965 888-72-64</a>
+                        </div>
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Email</span>
+                            <a href="mailto:Reverie.Hall@mail.ru" class="dropdown-value">Reverie.Hall@mail.ru</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="index.html#reservation" class="btn reservation-nav-btn">Reservation</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="side-menu-overlay" id="sideMenuOverlay"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+        <button class="side-menu-close" id="sideMenuClose" aria-label="Close menu">&times;</button>
+
+        <div class="side-menu-brand">
+            <img src="img/Mono.png" alt="Reverie Hall">
+        </div>
+
+        <nav class="side-menu-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="interior.html">Interior</a></li>
+                <li><a href="#" class="active">Delivery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="#">Reviews</a></li>
+            </ul>
+        </nav>
+
+        <div class="side-menu-contacts">
+            <div class="side-contact-item">
+                <span class="side-contact-label">Phone</span>
+                <a href="tel:+79658194210" class="side-contact-value">+7 965 888-72-64</a>
+            </div>
+            <div class="side-contact-item">
+                <span class="side-contact-label">Email</span>
+                <a href="mailto:Reverie.Hall@mail.ru" class="side-contact-value">Reverie.Hall@mail.ru</a>
+            </div>
+            <a href="index.html#reservation" class="btn reservation-nav-btn side-reservation-btn">Reservation</a>
+        </div>
+    </aside>
+
+    <div class="menu_body">
+
+        <div class="container tranding">
+            <h3>Menu</h3>
+            <a href="bell_berange.html"><div class="bell-btn"><img src="img/Bell.png" alt="Bell"></div></a>
+        </div>
+
+        <section class="menu-nav" id="menuNav">
+            <a href="#sec-soups" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Soup_nav.png" alt="Soups"></div>
+                <span class="menu-nav__title">Soups</span>
+            </a>
+            <a href="#sec-meat" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Meat_nav.png" alt="Meat Dishes"></div>
+                <span class="menu-nav__title">Meat Dishes</span>
+            </a>
+            <a href="#sec-fish" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Fish_nav.png" alt="Fish Dishes"></div>
+                <span class="menu-nav__title">Fish Dishes</span>
+            </a>
+            <a href="#sec-sides" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Side_nav.png" alt="Sides"></div>
+                <span class="menu-nav__title">Sides</span>
+            </a>
+            <a href="#sec-salads" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Salad_nav.png" alt="Salads"></div>
+                <span class="menu-nav__title">Salads</span>
+            </a>
+            <a href="#sec-snacks" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Snack_nav.png" alt="Appetisers"></div>
+                <span class="menu-nav__title">Appetisers</span>
+            </a>
+            <a href="#sec-desserts" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Desert_nav.png" alt="Desserts"></div>
+                <span class="menu-nav__title">Desserts</span>
+            </a>
+            <a href="#sec-cold" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Cold_nav.png" alt="Cold Drinks"></div>
+                <span class="menu-nav__title">Cold Drinks</span>
+            </a>
+            <a href="#sec-hot" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Hot_nav.png" alt="Hot Drinks"></div>
+                <span class="menu-nav__title">Hot Drinks</span>
+            </a>
+        </section>
+
+        <section class="dish-hero" id="dishHero">
+            <div class="dish-hero__frame"></div>
+            <div class="dish-hero__image">
+                <img id="heroImage" src="img/Soup1.jpg" alt="Signature dish">
+            </div>
+            <div class="dish-hero__info">
+                <h2 class="dish-hero__title" id="heroTitle">French Onion Soup Gratinée</h2>
+                <p class="dish-hero__desc" id="heroDesc">Classic French onion soup with caramelised onions and a Gruyère crust.</p>
+
+                <span class="dish-hero__label">Ingredients</span>
+                <div class="dish-hero__ingredients" id="heroIngredients"></div>
+
+                <div class="dish-hero__kbju" id="heroKbju">
+                    <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                    <div><span class="kbju-label">Protein</span><span class="kbju-value">18 g</span></div>
+                    <div><span class="kbju-label">Fat</span><span class="kbju-value">22 g</span></div>
+                    <div><span class="kbju-label">Carbs</span><span class="kbju-value">36 g</span></div>
+                </div>
+
+                <div class="dish-hero__price" id="heroPrice">890 ₽</div>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-soups">
+            <h3 class="menu-category__title">Soups</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="French Onion Soup Gratinée"
+                    data-desc="Classic French onion soup with caramelised onions and a Gruyère crust."
+                    data-ingredients="Rich beef broth|Caramelised yellow onions|Unsalted butter|Dry white wine|Toasted baguette slices|Grated Gruyère cheese"
+                    data-kbju="420|18|22|36"
+                    data-price="890 ₽" data-img="img/Soup1.jpg">
+                    <div class="menu-card__img"><img src="img/Soup1.jpg" alt="French Onion Soup"></div>
+                    <div class="menu-card__name">French Onion Soup Gratinée</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Rich beef broth</span><span>— Caramelised yellow onions</span><span>— Unsalted butter</span><span>— Dry white wine</span><span>— Toasted baguette slices</span><span>— Grated Gruyère cheese</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">22</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">36</span></div>
+                    </div>
+                    <div class="menu-card__price">890 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="890">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Bouillabaisse"
+                    data-desc="Marseille fish soup with saffron, served with rouille and croutons."
+                    data-ingredients="Fresh sea bass fillet|Black mussels|Tiger prawns|Squid rings|Ripe tomatoes|Saffron threads|Fennel bulb"
+                    data-kbju="380|32|16|22"
+                    data-price="1250 ₽" data-img="img/Soup2.jpg">
+                    <div class="menu-card__img"><img src="img/Soup2.jpg" alt="Bouillabaisse"></div>
+                    <div class="menu-card__name">Bouillabaisse</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Fresh sea bass fillet</span><span>— Black mussels</span><span>— Tiger prawns</span><span>— Squid rings</span><span>— Ripe tomatoes</span><span>— Saffron threads</span><span>— Fennel bulb</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">16</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">22</span></div>
+                    </div>
+                    <div class="menu-card__price">1250 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1250">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Crayfish Bisque"
+                    data-desc="Velvety cream soup made from crayfish shells with a touch of cognac."
+                    data-ingredients="Roasted crayfish shells|Heavy cream 33%|Cognac|Carrot|Yellow onion|Celery stalk|Tomato paste"
+                    data-kbju="450|20|32|18"
+                    data-price="1350 ₽" data-img="img/Soup3.jpg">
+                    <div class="menu-card__img"><img src="img/Soup3.jpg" alt="Crayfish Bisque"></div>
+                    <div class="menu-card__name">Crayfish Bisque</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Roasted crayfish shells</span><span>— Heavy cream 33%</span><span>— Cognac</span><span>— Carrot</span><span>— Yellow onion</span><span>— Celery stalk</span><span>— Tomato paste</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">450</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">20</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">18</span></div>
+                    </div>
+                    <div class="menu-card__price">1350 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1350">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Truffle Consommé"
+                    data-desc="Crystal-clear beef consommé with shaved black truffle."
+                    data-ingredients="Prime beef tenderloin|Chicken bones|Egg whites|Carrot|Yellow onion|Celery stalk|Fresh black truffle"
+                    data-kbju="280|26|12|8"
+                    data-price="980 ₽" data-img="img/Soup4.jpg">
+                    <div class="menu-card__img"><img src="img/Soup4.jpg" alt="Truffle Consommé"></div>
+                    <div class="menu-card__name">Truffle Consommé</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Prime beef tenderloin</span><span>— Chicken bones</span><span>— Egg whites</span><span>— Carrot</span><span>— Yellow onion</span><span>— Celery stalk</span><span>— Fresh black truffle</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">280</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">26</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">12</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">8</span></div>
+                    </div>
+                    <div class="menu-card__price">980 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="980">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-meat">
+            <h3 class="menu-category__title">Meat Dishes</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Rack of Lamb with Provencal Herbs"
+                    data-desc="Roasted rack of lamb with a crust of Provencal herbs. Served with Demi-glace sauce."
+                    data-ingredients="Rack of lamb|Fresh rosemary|Fresh thyme|Dried oregano|Garlic cloves|Extra virgin olive oil|Demi-glace sauce"
+                    data-kbju="620|48|42|4"
+                    data-price="1890 ₽" data-img="img/Meat1.jpg">
+                    <div class="menu-card__img"><img src="img/Meat1.jpg" alt="Rack of Lamb"></div>
+                    <div class="menu-card__name">Rack of Lamb</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Rack of lamb</span><span>— Fresh rosemary</span><span>— Fresh thyme</span><span>— Dried oregano</span><span>— Garlic cloves</span><span>— Extra virgin olive oil</span><span>— Demi-glace sauce</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">620</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">48</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">42</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">4</span></div>
+                    </div>
+                    <div class="menu-card__price">1890 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1890">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Coq au Vin"
+                    data-desc="Chicken braised in red Burgundy wine with mushrooms and bacon. Served with red wine sauce."
+                    data-ingredients="Farm-raised chicken|Red Burgundy wine|Button mushrooms|Smoked bacon lardons|Pearl onions|Carrot|Fresh thyme|Red wine sauce"
+                    data-kbju="580|42|32|12"
+                    data-price="1790 ₽" data-img="img/Meat2.jpg">
+                    <div class="menu-card__img"><img src="img/Meat2.jpg" alt="Coq au Vin"></div>
+                    <div class="menu-card__name">Coq au Vin</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Farm-raised chicken</span><span>— Red Burgundy wine</span><span>— Button mushrooms</span><span>— Smoked bacon lardons</span><span>— Pearl onions</span><span>— Carrot</span><span>— Fresh thyme</span><span>— Red wine sauce</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">580</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">42</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">12</span></div>
+                    </div>
+                    <div class="menu-card__price">1790 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1790">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Duck Confit"
+                    data-desc="Duck leg slow-cooked in its own fat, served with cherry sauce."
+                    data-ingredients="Duck leg|Rendered duck fat|Garlic cloves|Fresh thyme|Sea salt|Black pepper|Cherry sauce"
+                    data-kbju="680|38|54|6"
+                    data-price="1650 ₽" data-img="img/Meat3.jpg">
+                    <div class="menu-card__img"><img src="img/Meat3.jpg" alt="Duck Confit"></div>
+                    <div class="menu-card__name">Duck Confit</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Duck leg</span><span>— Rendered duck fat</span><span>— Garlic cloves</span><span>— Fresh thyme</span><span>— Sea salt</span><span>— Black pepper</span><span>— Cherry sauce</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">680</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">38</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">54</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">6</span></div>
+                    </div>
+                    <div class="menu-card__price">1650 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1650">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Beef Tartare"
+                    data-desc="Hand-chopped premium beef with capers and onion, egg yolk, served with tartar sauce."
+                    data-ingredients="Prime beef tenderloin|Capers|Shallot|Cornichons|Dijon mustard|Free-range egg yolk|Tartar sauce"
+                    data-kbju="480|36|32|6"
+                    data-price="1450 ₽" data-img="img/Meat4.jpg">
+                    <div class="menu-card__img"><img src="img/Meat4.jpg" alt="Beef Tartare"></div>
+                    <div class="menu-card__name">Beef Tartare</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Prime beef tenderloin</span><span>— Capers</span><span>— Shallot</span><span>— Cornichons</span><span>— Dijon mustard</span><span>— Free-range egg yolk</span><span>— Tartar sauce</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">480</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">36</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">6</span></div>
+                    </div>
+                    <div class="menu-card__price">1450 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1450">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-fish">
+            <h3 class="menu-category__title">Fish Dishes</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Coquilles Saint-Jacques"
+                    data-desc="Scallops baked in their shells with a creamy mushroom sauce."
+                    data-ingredients="Fresh scallops|Heavy cream|Gruyère cheese|Button mushrooms|Shallot|Dry white wine|Unsalted butter"
+                    data-kbju="520|34|36|10"
+                    data-price="1650 ₽" data-img="img/Fish1.jpg">
+                    <div class="menu-card__img"><img src="img/Fish1.jpg" alt="Coquilles Saint-Jacques"></div>
+                    <div class="menu-card__name">Coquilles Saint-Jacques</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Fresh scallops</span><span>— Heavy cream</span><span>— Gruyère cheese</span><span>— Button mushrooms</span><span>— Shallot</span><span>— Dry white wine</span><span>— Unsalted butter</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">520</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">34</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">36</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">10</span></div>
+                    </div>
+                    <div class="menu-card__price">1650 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1650">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Fish en Papillote"
+                    data-desc="White fish baked in parchment with lemon and rosemary."
+                    data-ingredients="Cod fillet|Fresh lemon|Fresh rosemary|Fresh thyme|Extra virgin olive oil|Dry white wine"
+                    data-kbju="380|42|18|6"
+                    data-price="1420 ₽" data-img="img/Fish2.jpg">
+                    <div class="menu-card__img"><img src="img/Fish2.jpg" alt="Fish en Papillote"></div>
+                    <div class="menu-card__name">Fish en Papillote</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Cod fillet</span><span>— Fresh lemon</span><span>— Fresh rosemary</span><span>— Fresh thyme</span><span>— Extra virgin olive oil</span><span>— Dry white wine</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">42</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">6</span></div>
+                    </div>
+                    <div class="menu-card__price">1420 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1420">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Sole Meunière"
+                    data-desc="Sole fillet pan-fried in butter with lemon and parsley."
+                    data-ingredients="Dover sole fillet|All-purpose flour|Unsalted butter|Fresh lemon|Flat-leaf parsley|Sea salt|Black pepper"
+                    data-kbju="460|38|28|12"
+                    data-price="1350 ₽" data-img="img/Fish3.jpg">
+                    <div class="menu-card__img"><img src="img/Fish3.jpg" alt="Sole Meunière"></div>
+                    <div class="menu-card__name">Sole Meunière</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Dover sole fillet</span><span>— All-purpose flour</span><span>— Unsalted butter</span><span>— Fresh lemon</span><span>— Flat-leaf parsley</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">460</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">38</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">28</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">12</span></div>
+                    </div>
+                    <div class="menu-card__price">1350 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1350">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Salmon Confit"
+                    data-desc="Salmon slow-cooked in olive oil, served with lemon and herbs."
+                    data-ingredients="Atlantic salmon|Extra virgin olive oil|Fresh thyme|Fresh rosemary|Garlic cloves|Fresh lemon|Sea salt|Black pepper"
+                    data-kbju="420|40|26|2"
+                    data-price="1400 ₽" data-img="img/Fish4.jpg">
+                    <div class="menu-card__img"><img src="img/Fish4.jpg" alt="Salmon Confit"></div>
+                    <div class="menu-card__name">Salmon Confit</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Atlantic salmon</span><span>— Extra virgin olive oil</span><span>— Fresh thyme</span><span>— Fresh rosemary</span><span>— Garlic cloves</span><span>— Fresh lemon</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">40</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">26</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">2</span></div>
+                    </div>
+                    <div class="menu-card__price">1400 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1400">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-sides">
+            <h3 class="menu-category__title">Sides</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Gratin Dauphinois"
+                    data-desc="Thinly sliced potatoes baked in cream and garlic."
+                    data-ingredients="Waxy potatoes|Heavy cream|Whole milk|Garlic cloves|Ground nutmeg|Unsalted butter"
+                    data-kbju="380|8|22|38"
+                    data-price="590 ₽" data-img="img/Side1.jpg">
+                    <div class="menu-card__img"><img src="img/Side1.jpg" alt="Gratin Dauphinois"></div>
+                    <div class="menu-card__name">Gratin Dauphinois</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Waxy potatoes</span><span>— Heavy cream</span><span>— Whole milk</span><span>— Garlic cloves</span><span>— Ground nutmeg</span><span>— Unsalted butter</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">8</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">22</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">38</span></div>
+                    </div>
+                    <div class="menu-card__price">590 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="590">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Ratatouille"
+                    data-desc="Baked courgette, aubergine and tomato spirals with herbs."
+                    data-ingredients="Courgette|Aubergine|Ripe tomatoes|Yellow onion|Garlic cloves|Fresh thyme|Extra virgin olive oil"
+                    data-kbju="220|5|12|24"
+                    data-price="590 ₽" data-img="img/Side2.jpg">
+                    <div class="menu-card__img"><img src="img/Side2.jpg" alt="Ratatouille"></div>
+                    <div class="menu-card__name">Ratatouille</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Courgette</span><span>— Aubergine</span><span>— Ripe tomatoes</span><span>— Yellow onion</span><span>— Garlic cloves</span><span>— Fresh thyme</span><span>— Extra virgin olive oil</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">220</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">5</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">12</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">24</span></div>
+                    </div>
+                    <div class="menu-card__price">590 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="590">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Green Beans"
+                    data-desc="Fresh green beans sautéed with garlic and olive oil."
+                    data-ingredients="Fresh green beans|Garlic cloves|Extra virgin olive oil|Sea salt|Black pepper"
+                    data-kbju="160|4|10|14"
+                    data-price="490 ₽" data-img="img/Side3.jpg">
+                    <div class="menu-card__img"><img src="img/Side3.jpg" alt="Green Beans"></div>
+                    <div class="menu-card__name">Green Beans</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Fresh green beans</span><span>— Garlic cloves</span><span>— Extra virgin olive oil</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">160</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">4</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">10</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">14</span></div>
+                    </div>
+                    <div class="menu-card__price">490 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="490">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Truffle Mashed Potatoes"
+                    data-desc="Smooth mashed potatoes with butter and black truffle."
+                    data-ingredients="Russet potatoes|Heavy cream|Unsalted butter|Fresh black truffle|Sea salt|Black pepper"
+                    data-kbju="340|6|20|34"
+                    data-price="680 ₽" data-img="img/Side4.jpg">
+                    <div class="menu-card__img"><img src="img/Side4.jpg" alt="Truffle Mashed Potatoes"></div>
+                    <div class="menu-card__name">Truffle Mashed Potatoes</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Russet potatoes</span><span>— Heavy cream</span><span>— Unsalted butter</span><span>— Fresh black truffle</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">340</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">6</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">20</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">34</span></div>
+                    </div>
+                    <div class="menu-card__price">680 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="680">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-salads">
+            <h3 class="menu-category__title">Salads</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Niçoise"
+                    data-desc="Salad with seared tuna, anchovies, green beans, egg and olives."
+                    data-ingredients="Seared tuna steak|Anchovy fillets|Green beans|Free-range egg|Kalamata olives|Cherry tomatoes|New potatoes|Extra virgin olive oil"
+                    data-kbju="420|28|26|18"
+                    data-price="950 ₽" data-img="img/Salad1.jpg">
+                    <div class="menu-card__img"><img src="img/Salad1.jpg" alt="Niçoise"></div>
+                    <div class="menu-card__name">Niçoise</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Seared tuna steak</span><span>— Anchovy fillets</span><span>— Green beans</span><span>— Free-range egg</span><span>— Kalamata olives</span><span>— Cherry tomatoes</span><span>— New potatoes</span><span>— Extra virgin olive oil</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">28</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">26</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">18</span></div>
+                    </div>
+                    <div class="menu-card__price">950 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="950">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Lyonnaise Salad"
+                    data-desc="Frisée salad with warm bacon, croutons and poached egg."
+                    data-ingredients="Curly frisée lettuce|Smoked bacon lardons|Poached egg|Sourdough croutons|Dijon mustard|Red wine vinegar|Extra virgin olive oil"
+                    data-kbju="380|18|28|14"
+                    data-price="870 ₽" data-img="img/Salad2.jpg">
+                    <div class="menu-card__img"><img src="img/Salad2.jpg" alt="Lyonnaise Salad"></div>
+                    <div class="menu-card__name">Lyonnaise Salad</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Curly frisée lettuce</span><span>— Smoked bacon lardons</span><span>— Poached egg</span><span>— Sourdough croutons</span><span>— Dijon mustard</span><span>— Red wine vinegar</span><span>— Extra virgin olive oil</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">28</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">14</span></div>
+                    </div>
+                    <div class="menu-card__price">870 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="870">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Géziers Salad"
+                    data-desc="Salad with duck liver, olives and crispy croutons."
+                    data-ingredients="Mixed salad leaves|Duck liver slices|Black olives|Crispy croutons|Extra virgin olive oil|Balsamic vinegar"
+                    data-kbju="440|20|32|16"
+                    data-price="990 ₽" data-img="img/Salad3.jpg">
+                    <div class="menu-card__img"><img src="img/Salad3.jpg" alt="Géziers Salad"></div>
+                    <div class="menu-card__name">Géziers Salad</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Mixed salad leaves</span><span>— Duck liver slices</span><span>— Black olives</span><span>— Crispy croutons</span><span>— Extra virgin olive oil</span><span>— Balsamic vinegar</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">440</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">20</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">16</span></div>
+                    </div>
+                    <div class="menu-card__price">990 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="990">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Panzanella Provençale"
+                    data-desc="Provencal salad with tomatoes, cucumber, olives and basil."
+                    data-ingredients="Ripe tomatoes|Cucumber|Black olives|Fresh basil|Red onion|Toasted croutons|Extra virgin olive oil|Red wine vinegar"
+                    data-kbju="280|6|18|22"
+                    data-price="820 ₽" data-img="img/Salad4.jpg">
+                    <div class="menu-card__img"><img src="img/Salad4.jpg" alt="Panzanella Provençale"></div>
+                    <div class="menu-card__name">Panzanella Provençale</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Ripe tomatoes</span><span>— Cucumber</span><span>— Black olives</span><span>— Fresh basil</span><span>— Red onion</span><span>— Toasted croutons</span><span>— Extra virgin olive oil</span><span>— Red wine vinegar</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">280</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">6</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">22</span></div>
+                    </div>
+                    <div class="menu-card__price">820 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="820">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-snacks">
+            <h3 class="menu-category__title">Appetisers</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Foie Gras Sandwiches"
+                    data-desc="Baguette toast with duck liver pâté and berry confit."
+                    data-ingredients="Toasted baguette|Foie gras pâté|Mixed berry confit|Unsalted butter|Sea salt|Black pepper"
+                    data-kbju="360|12|24|24"
+                    data-price="890 ₽" data-img="img/Snack1.jpg">
+                    <div class="menu-card__img"><img src="img/Snack1.jpg" alt="Foie Gras Sandwiches"></div>
+                    <div class="menu-card__name">Foie Gras Sandwiches</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Toasted baguette</span><span>— Foie gras pâté</span><span>— Mixed berry confit</span><span>— Unsalted butter</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">360</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">12</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">24</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">24</span></div>
+                    </div>
+                    <div class="menu-card__price">890 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="890">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Canapés"
+                    data-desc="Assorted mini appetisers on crispy toast."
+                    data-ingredients="Baguette slices|Aged cheese|Cured ham|Green olives|Cherry tomatoes|Duck pâté|Unsalted butter"
+                    data-kbju="320|14|20|22"
+                    data-price="750 ₽" data-img="img/Snack2.jpg">
+                    <div class="menu-card__img"><img src="img/Snack2.jpg" alt="Canapés"></div>
+                    <div class="menu-card__name">Canapés</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Baguette slices</span><span>— Aged cheese</span><span>— Cured ham</span><span>— Green olives</span><span>— Cherry tomatoes</span><span>— Duck pâté</span><span>— Unsalted butter</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">320</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">14</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">20</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">22</span></div>
+                    </div>
+                    <div class="menu-card__price">750 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="750">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Baked Camembert"
+                    data-desc="Camembert baked until soft with garlic, thyme and honey."
+                    data-ingredients="Camembert cheese|Garlic cloves|Fresh thyme|Acacia honey|Extra virgin olive oil"
+                    data-kbju="480|24|38|12"
+                    data-price="790 ₽" data-img="img/Snack3.jpg">
+                    <div class="menu-card__img"><img src="img/Snack3.jpg" alt="Baked Camembert"></div>
+                    <div class="menu-card__name">Baked Camembert</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Camembert cheese</span><span>— Garlic cloves</span><span>— Fresh thyme</span><span>— Acacia honey</span><span>— Extra virgin olive oil</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">480</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">24</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">38</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">12</span></div>
+                    </div>
+                    <div class="menu-card__price">790 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="790">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Exotic Mix"
+                    data-desc="Burgundy snails and frog legs in garlic-herb butter."
+                    data-ingredients="Burgundy snails|Frog legs|Garlic cloves|Flat-leaf parsley|Unsalted butter|Sea salt|Black pepper"
+                    data-kbju="420|28|30|8"
+                    data-price="1200 ₽" data-img="img/Snack4.jpg">
+                    <div class="menu-card__img"><img src="img/Snack4.jpg" alt="Exotic Mix"></div>
+                    <div class="menu-card__name">Exotic Mix</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Burgundy snails</span><span>— Frog legs</span><span>— Garlic cloves</span><span>— Flat-leaf parsley</span><span>— Unsalted butter</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">28</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">30</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">8</span></div>
+                    </div>
+                    <div class="menu-card__price">1200 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1200">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-desserts">
+            <h3 class="menu-category__title">Desserts</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Crème Brûlée"
+                    data-desc="Vanilla custard under a caramel crust."
+                    data-ingredients="Heavy cream|Free-range egg yolks|Caster sugar|Madagascar vanilla"
+                    data-kbju="380|6|24|34"
+                    data-price="750 ₽" data-img="img/Desert1.jpg">
+                    <div class="menu-card__img"><img src="img/Desert1.jpg" alt="Crème Brûlée"></div>
+                    <div class="menu-card__name">Crème Brûlée</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Heavy cream</span><span>— Free-range egg yolks</span><span>— Caster sugar</span><span>— Madagascar vanilla</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">6</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">24</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">34</span></div>
+                    </div>
+                    <div class="menu-card__price">750 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="750">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Millefeuille"
+                    data-desc="Puff pastry layered with pastry cream and berries."
+                    data-ingredients="Puff pastry sheets|Vanilla pastry cream|Fresh berries|Caster sugar|Icing sugar"
+                    data-kbju="420|8|26|38"
+                    data-price="1090 ₽" data-img="img/Desert2.jpg">
+                    <div class="menu-card__img"><img src="img/Desert2.jpg" alt="Millefeuille"></div>
+                    <div class="menu-card__name">Millefeuille</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Puff pastry sheets</span><span>— Vanilla pastry cream</span><span>— Fresh berries</span><span>— Caster sugar</span><span>— Icing sugar</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">8</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">26</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">38</span></div>
+                    </div>
+                    <div class="menu-card__price">1090 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="1090">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Tarte Tatin"
+                    data-desc="Upside-down caramelised apple tart."
+                    data-ingredients="Golden apples|Caster sugar|Unsalted butter|Puff pastry|Ground cinnamon"
+                    data-kbju="360|4|18|48"
+                    data-price="790 ₽" data-img="img/Desert3.jpg">
+                    <div class="menu-card__img"><img src="img/Desert3.jpg" alt="Tarte Tatin"></div>
+                    <div class="menu-card__name">Tarte Tatin</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Golden apples</span><span>— Caster sugar</span><span>— Unsalted butter</span><span>— Puff pastry</span><span>— Ground cinnamon</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">360</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">4</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">48</span></div>
+                    </div>
+                    <div class="menu-card__price">790 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="790">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Macarons"
+                    data-desc="French almond macarons with various fillings."
+                    data-ingredients="Almond flour|Egg whites|Caster sugar|Heavy cream|Dark chocolate|Fresh berries"
+                    data-kbju="280|6|14|34"
+                    data-price="850 ₽" data-img="img/Desert4.jpg">
+                    <div class="menu-card__img"><img src="img/Desert4.jpg" alt="Macarons"></div>
+                    <div class="menu-card__name">Macarons</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Almond flour</span><span>— Egg whites</span><span>— Caster sugar</span><span>— Heavy cream</span><span>— Dark chocolate</span><span>— Fresh berries</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">280</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">6</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">14</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">34</span></div>
+                    </div>
+                    <div class="menu-card__price">850 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="850">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-cold">
+            <h3 class="menu-category__title">Cold Drinks</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Mineral Water"
+                    data-desc="Still or sparkling mineral water."
+                    data-ingredients="Natural mineral water|Hypoallergenic food coloring"
+                    data-kbju="0|0|0|0"
+                    data-price="480 ₽" data-img="img/Cold1.jpg">
+                    <div class="menu-card__img"><img src="img/Cold1.jpg" alt="Mineral Water"></div>
+                    <div class="menu-card__name">Mineral Water</div>
+                    <div class="menu-card__ingredients"><span>— Natural mineral water</span><span>— Hypoallergenic food coloring</span></div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">0</span></div>
+                    </div>
+                    <div class="menu-card__price">480 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="480">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Juices"
+                    data-desc="Assorted juices: apple, cherry, orange, pomegranate, multifruit, grape, pineapple."
+                    data-ingredients="Apple juice|Cherry juice|Orange juice|Pomegranate juice|Multifruit juice|Grape juice|Pineapple juice"
+                    data-kbju="150|1|0|35"
+                    data-price="450 ₽" data-img="img/Cold2.jpg">
+                    <div class="menu-card__img"><img src="img/Cold2.jpg" alt="Juices"></div>
+                    <div class="menu-card__name">Juices</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Apple juice</span><span>— Cherry juice</span><span>— Orange juice</span><span>— Pomegranate juice</span><span>— Multifruit juice</span><span>— Grape juice</span><span>— Pineapple juice</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">150</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">1</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">35</span></div>
+                    </div>
+                    <div class="menu-card__price">450 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="450">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Citron Pressé"
+                    data-desc="Freshly squeezed lemon juice with sugar and water."
+                    data-ingredients="Fresh lemons|Caster sugar|Chilled water"
+                    data-kbju="90|1|0|22"
+                    data-price="420 ₽" data-img="img/Cold3.jpg">
+                    <div class="menu-card__img"><img src="img/Cold3.jpg" alt="Citron Pressé"></div>
+                    <div class="menu-card__name">Citron Pressé</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Fresh lemons</span><span>— Caster sugar</span><span>— Chilled water</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">90</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">1</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">22</span></div>
+                    </div>
+                    <div class="menu-card__price">420 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="420">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="French Wine"
+                    data-desc="Selection of French red, white and rosé wines."
+                    data-ingredients="French red wine|French white wine|French rosé wine"
+                    data-kbju="130|0|0|5"
+                    data-price="from 590 ₽" data-img="img/Cold4.jpg">
+                    <div class="menu-card__img"><img src="img/Cold4.jpg" alt="French Wine"></div>
+                    <div class="menu-card__name">French Wine</div>
+                    <div class="menu-card__ingredients">
+                        <span>— French red wine</span><span>— French white wine</span><span>— French rosé wine</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">130</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">5</span></div>
+                    </div>
+                    <div class="menu-card__price">from 590 ₽</div>
+                    <div class="menu-card__actions">
+                        <button class="menu-card__add-btn" data-price="590">Add to Cart</button>
+                        <div class="qty-control" data-qty-control hidden>
+                            <button class="qty-btn qty-minus" type="button">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn qty-plus" type="button">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <section class="cart-section" id="cart">
+    <div class="cart-header">
+        <h3>Your Cart</h3>
+        <p class="cart-subtitle">Your selected dishes</p>
+    </div>
+
+    <div class="cart-content">
+        <p class="cart-empty">Your cart is empty.</p>
+        <div class="cart-items"></div>
+
+        <div class="cart-total">
+            <span class="cart-total-label">Total:</span>
+            <span class="cart-total-price">0 ₽</span>
+        </div>
+
+        <button class="cart-checkout-btn" type="button" disabled>
+            Proceed to Checkout
+        </button>
+    </div>
+</section>
+
+<section class="checkout-section" id="checkout">
+    <div class="checkout-header">
+        <h3>Checkout</h3>
+        <p class="checkout-subtitle">Complete your order</p>
+    </div>
+
+    <form class="checkout-form">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="customerName">Name</label>
+                <input id="customerName" name="name" type="text" placeholder="Your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customerPhone">Phone</label>
+                <input id="customerPhone" name="phone" type="tel" placeholder="Your phone" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group full-width">
+                <label for="customerAddress">Delivery address</label>
+                <input id="customerAddress" name="address" type="text" placeholder="Your address" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group full-width">
+                <label>Payment method</label>
+                <div class="payment-methods">
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="Cash" checked>
+                        Cash
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="Card">
+                        Card
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <button class="checkout-submit-btn" type="submit">
+            Place Order
+        </button>
+    </form>
+</section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-info">
+                    <div class="section-title">Phone</div>
+                    <div class="section-value">+7 965 888-72-64</div>
+                </div>
+                <div class="footer-info">
+                    <div class="section-title">Working Hours</div>
+                    <div class="section-value">
+                        <span>MON-THU: 11:00 — 21:00</span>
+                        <span>FRI-SUN: 12:00 — 21:00</span>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <div class="section-title">Address</div>
+                    <div class="section-value">Moscow, Tverskaya St., 15</div>
+                </div>
+            </div>
+
+            <div class="footer-center">
+                <img src="img/mono.png" class="footer-logo" alt="Velvet Folly">
+            </div>
+
+            <div class="footer-right">
+                <ul class="footer-links">
+                    <li><span class="bullet">☞</span><a href="pdf/requisites.pdf">Requisites</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/certificate.pdf">Sanitary Certificate</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/rules.pdf">House Rules</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/policy.pdf">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            © Velvet Folly. All rights reserved. 2026<br>18+
+        </div>
+    </footer>
+
+        <script src="js/burger.js"></script>
+        <script src="js/delivery-hero.js"></script>
+
+    </body>
+</html>

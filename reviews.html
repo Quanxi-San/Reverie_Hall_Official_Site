@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverie Hall — Reviews</title>
+    <link rel="stylesheet" href="css/reviews.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <button class="burger-toggle" id="burgerToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="sideMenu">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+
+            <a href="index.html" class="header-logo">
+                <img src="img/Mono.png" alt="Reverie Hall">
+            </a>
+
+            <nav class="nav-left">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="interior.html">Interior</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li><a href="news.html">News</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-right">
+                <ul>
+                    <li><a href="reviews.html" class="active">Reviews</a></li>
+                </ul>
+                <div class="dropdown">
+                    <button class="btn contact-btn dropdown-toggle">Contact</button>
+                    <div class="dropdown-content">
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Phone</span>
+                            <a href="tel:+79658194210" class="dropdown-value">+7 965 888-72-64</a>
+                        </div>
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Email</span>
+                            <a href="mailto:Reverie.Hall@mail.ru" class="dropdown-value">Reverie.Hall@mail.ru</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="index.html#reservation" class="btn reservation-nav-btn">Reservation</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="side-menu-overlay" id="sideMenuOverlay"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+        <button class="side-menu-close" id="sideMenuClose" aria-label="Закрыть меню">&times;</button>
+
+        <div class="side-menu-brand">
+            <img src="img/Mono.png" alt="Reverie Hall">
+        </div>
+
+        <nav class="side-menu-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="interior.html">Interior</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="reviews.html" class="active">Reviews</a></li>
+            </ul>
+        </nav>
+
+        <div class="side-menu-contacts">
+            <div class="side-contact-item">
+                <span class="side-contact-label">Phone</span>
+                <a href="tel:+79658887264" class="side-contact-value">+7 965 888-72-64</a>
+            </div>
+            <div class="side-contact-item">
+                <span class="side-contact-label">Email</span>
+                <a href="mailto:Reverie.Hall@mail.ru" class="side-contact-value">Reverie.Hall@mail.ru</a>
+            </div>
+            <a href="index.html#reservation" class="btn reservation-nav-btn side-reservation-btn">Reservation</a>
+        </div>
+    </aside>
+
+    <main class="reviews-main">
+        <h1 class="reviews-title">Guest Reviews</h1>
+
+        <div class="reviews-grid">
+
+            <article class="review-card">
+                <div class="review-header">
+                    <img src="img/avatars/avatar1.jpg" alt="Avatar" class="review-avatar">
+                    <span class="review-name">Anna K.</span>
+                </div>
+                <div class="review-divider"></div>
+                <p class="review-text">
+                    The atmosphere is simply magical. Candles, velvet, live cello — it felt like stepping into another era. Dinner turned into a real performance.
+                </p>
+                <div class="review-divider"></div>
+                <div class="review-rating" aria-label="Rated 5 out of 5">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <img src="img/avatars/avatar2.jpg" alt="Avatar" class="review-avatar">
+                    <span class="review-name">Dmitry V.</span>
+                </div>
+                <div class="review-divider"></div>
+                <p class="review-text">
+                    Came in for a daytime business meeting — quiet, calm, no distractions. The cuisine was excellent, the service flawless. They say the evening is a completely different story.
+                </p>
+                <div class="review-divider"></div>
+                <div class="review-rating" aria-label="Rated 4 out of 5">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star empty">★</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <img src="img/avatars/avatar3.jpg" alt="Avatar" class="review-avatar">
+                    <span class="review-name">Maria S.</span>
+                </div>
+                <div class="review-divider"></div>
+                <p class="review-text">
+                    Went with a friend to the evening show. The actors draw you in gently, never intrusively. We left with the feeling of a small celebration. We will definitely be back.
+                </p>
+                <div class="review-divider"></div>
+                <div class="review-rating" aria-label="Rated 5 out of 5">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <img src="img/avatars/avatar4.jpg" alt="Avatar" class="review-avatar">
+                    <span class="review-name">Igor L.</span>
+                </div>
+                <div class="review-divider"></div>
+                <p class="review-text">
+                    The interiors are impressive and the music is live — a plus. But the portions felt small for the price. Still, we came for the atmosphere, and we got it in full.
+                </p>
+                <div class="review-divider"></div>
+                <div class="review-rating" aria-label="Rated 3 out of 5">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star empty">★</span>
+                    <span class="star empty">★</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <img src="img/avatars/avatar5.jpg" alt="Avatar" class="review-avatar">
+                    <span class="review-name">Ekaterina P.</span>
+                </div>
+                <div class="review-divider"></div>
+                <p class="review-text">
+                    We celebrated our anniversary here. The staff congratulated us discreetly, and the musicians played our melody. Little things that stay with you. Thank you for the evening.
+                </p>
+                <div class="review-divider"></div>
+                <div class="review-rating" aria-label="Rated 5 out of 5">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+            </article>
+
+            <article class="review-card">
+                <div class="review-header">
+                    <img src="img/avatars/avatar6.jpg" alt="Avatar" class="review-avatar">
+                    <span class="review-name">Pavel T.</span>
+                </div>
+                <div class="review-divider"></div>
+                <p class="review-text">
+                    We dropped in by chance and stayed the whole evening. Live violin, dim light, unhurried conversation — a rare place where time truly slows down.
+                </p>
+                <div class="review-divider"></div>
+                <div class="review-rating" aria-label="Rated 4 out of 5">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star empty">★</span>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <a href="bell_archibald.html"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
+
+    <div class="section-divider"></div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-info">
+                    <div class="section-title">Phone</div>
+                    <div class="section-value">+7 965 888-72-64</div>
+                </div>
+                <div class="footer-info">
+                    <div class="section-title">Working Hours</div>
+                    <div class="section-value">
+                        <span>MON-THU: 11:00 — 21:00</span>
+                        <span>FRI-SUN: 12:00 — 21:00</span>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <div class="section-title">Address</div>
+                    <div class="section-value">Moscow, Tverskaya St., 15</div>
+                </div>
+            </div>
+
+            <div class="footer-center">
+                <img src="img/mono.png" class="footer-logo" alt="Velvet Folly">
+            </div>
+
+            <div class="footer-right">
+                <ul class="footer-links">
+                    <li><span class="bullet">☞</span><a href="pdf/requisites.pdf">Requisites</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/certificate.pdf">Sanitary Certificate</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/rules.pdf">House Rules</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/policy.pdf">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            © Velvet Folly. All rights reserved. 2026<br>18+
+        </div>
+    </footer>
+
+    <script src="js/burger.js"></script>
+</body>
+</html>

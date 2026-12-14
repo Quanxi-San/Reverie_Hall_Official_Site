@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0808">
+    <title>Reverie Hall — News</title>
+    <link rel="stylesheet" href="css/news.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <button class="burger-toggle" id="burgerToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="sideMenu">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+            <a href="index.html" class="header-logo">
+                <img src="img/Mono.png" alt="Reverie Hall">
+            </a>
+            <nav class="nav-left">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="interior.html">Interior</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li><a href="news.html" class="active">News</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right">
+                <ul>
+                    <li><a href="reviews.html">Reviews</a></li>
+                </ul>
+                <div class="dropdown">
+                    <button class="btn contact-btn dropdown-toggle" type="button">Contact</button>
+                    <div class="dropdown-content">
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Phone</span>
+                            <a href="tel:+79658887264" class="dropdown-value">+7 965 888-72-64</a>
+                        </div>
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Email</span>
+                            <a href="mailto:Reverie.Hall@mail.ru" class="dropdown-value">Reverie.Hall@mail.ru</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="index.html#reservation" class="btn reservation-nav-btn">Reservation</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="side-menu-overlay" id="sideMenuOverlay"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+        <button class="side-menu-close" id="sideMenuClose" aria-label="Закрыть меню">&times;</button>
+        <div class="side-menu-brand"><img src="img/Mono.png" alt="Reverie Hall"></div>
+        <nav class="side-menu-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="interior.html">Interior</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="news.html" class="active">News</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+        </nav>
+        <div class="side-menu-contacts">
+            <div class="side-contact-item">
+                <span class="side-contact-label">Phone</span>
+                <a href="tel:+79658887264" class="side-contact-value">+7 965 888-72-64</a>
+            </div>
+            <div class="side-contact-item">
+                <span class="side-contact-label">Email</span>
+                <a href="mailto:Reverie.Hall@mail.ru" class="side-contact-value">Reverie.Hall@mail.ru</a>
+            </div>
+            <a href="index.html#reservation" class="btn reservation-nav-btn side-reservation-btn">Reservation</a>
+        </div>
+    </aside>
+
+    <main class="news-body">
+
+        <div class="container trending">
+            <h3>News</h3>
+        </div>
+
+        <section class="news-grid" id="newsGrid">
+
+            <article class="news-card" data-topics="menu" data-date="2026-10-12">
+                <div class="news-card__img">
+                    <img src="img/nev-1.png" alt="New seasonal menu">
+                </div>
+                <h4 class="news-card__title">A New Chapter of the Seasonal Menu</h4>
+                <p class="news-card__desc">Autumn flavours framed by French classics. We have updated our gastronomic collection: tender meat with Provencal herbs, dishes with forest mushrooms, velvety sauces and warming seasonal combinations.</p>
+                <a href="zaglushka.html" class="news-card__more">Read more →</a>
+                <div class="news-card__footer">
+                    <span class="news-tag">#Menu</span>
+                    <span class="news-card__date">12 October</span>
+                </div>
+            </article>
+
+            <article class="news-card" data-topics="menu" data-date="2026-10-12">
+                <div class="news-card__img">
+                    <img src="img/nev-2.png" alt="Signature cocktails">
+                </div>
+                <h4 class="news-card__title">Alchemy in a Crystal Glass</h4>
+                <p class="news-card__desc">A collection of signature cocktails. Our bar presents new combinations of spices, berries, citrus and herbs. Each cocktail has its own character, inspired by ancient elixirs and the atmosphere of dark velvet.</p>
+                <a href="zaglushka.html" class="news-card__more">Read more →</a>
+                <div class="news-card__footer">
+                    <span class="news-tag">#Menu</span>
+                    <span class="news-card__date">12 October</span>
+                </div>
+            </article>
+
+            <article class="news-card" data-topics="events" data-date="2026-10-08">
+                <div class="news-card__img">
+                    <img src="img/nev-3.png" alt="Candlelight music evening">
+                </div>
+                <h4 class="news-card__title">An Evening of Music by Candlelight</h4>
+                <p class="news-card__desc">When music becomes part of dinner. On certain evenings the hall is filled with live music, soft candlelight and the atmosphere of an old European salon.</p>
+                <a href="zaglushka.html" class="news-card__more">Read more →</a>
+                <div class="news-card__footer">
+                    <span class="news-tag">#Events</span>
+                    <span class="news-card__date">8 October</span>
+                </div>
+            </article>
+
+            <article class="news-card" data-topics="interior" data-date="2026-10-06">
+                <div class="news-card__img">
+                    <img src="img/nev-4.png" alt="New photo zone">
+                </div>
+                <h4 class="news-card__title">A Secret Corner for Your Stories</h4>
+                <p class="news-card__desc">A new photo zone in the interior. Velvet curtains, antique gold, dim light and expressive details — we have created a place where every frame takes on the mood of a gothic fairy tale.</p>
+                <a href="zaglushka.html" class="news-card__more">Read more →</a>
+                <div class="news-card__footer">
+                    <span class="news-tag">#Interior</span>
+                    <span class="news-card__date">6 October</span>
+                </div>
+            </article>
+
+            <article class="news-card" data-topics="special offers" data-date="2026-10-03">
+                <div class="news-card__img">
+                    <img src="img/nev-5.png" alt="Dinner for two">
+                </div>
+                <h4 class="news-card__title">An Evening Meant Only for You</h4>
+                <p class="news-card__desc">A special dinner format for two. Sometimes the best reason to get together is no reason at all. We invite you to share a slow candlelit dinner with refined dishes and vintage interior details.</p>
+                <a href="zaglushka.html" class="news-card__more">Read more →</a>
+                <div class="news-card__footer">
+                    <span class="news-tag">#Special Offers</span>
+                    <span class="news-card__date">3 October</span>
+                </div>
+            </article>
+
+            <article class="news-card" data-topics="interior" data-date="2026-10-01">
+                <div class="news-card__img">
+                    <img src="img/nev-6.png" alt="The art of details">
+                </div>
+                <h4 class="news-card__title">The Art of Details: Meet Our World</h4>
+                <p class="news-card__desc">The history of our interior and atmosphere. Behind every detail of our space there is an idea: the warm gleam of gold, deep burgundy, antique motifs and soft light.</p>
+                <a href="zaglushka.html" class="news-card__more">Read more →</a>
+                <div class="news-card__footer">
+                    <span class="news-tag">#Interior</span>
+                    <span class="news-card__date">1 October</span>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="news-filter" id="newsFilter">
+            <button class="news-filter__toggle" id="filterToggle">
+                <span>Filter by topic</span>
+                <span class="news-filter__arrow">▾</span>
+            </button>
+            <div class="news-filter__panel" id="filterPanel">
+                <div class="news-filter__buttons" id="filterButtons"></div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section class="newsletter">
+            <div class="newsletter__inner">
+                <div class="newsletter__text">
+                    <h3>Stay in the know</h3>
+                    <p>Subscribe to our newsletter to be the first to learn about promotions and events at the restaurant.</p>
+                </div>
+                <form class="newsletter__form" id="newsletterForm">
+                    <input type="email" id="newsletterEmail" placeholder="your@email.com" required>
+                    <button type="submit" class="btn newsletter__btn">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <a href="bell_amori.html"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
+
+    <div class="section-divider"></div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-info">
+                    <div class="section-title">Phone</div>
+                    <div class="section-value">+7 965 819-42-10</div>
+                </div>
+                <div class="footer-info">
+                    <div class="section-title">Working Hours</div>
+                    <div class="section-value">
+                        <span>MON-THU: 11:00 — 21:00</span>
+                        <span>FRI-SUN: 12:00 — 21:00</span>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <div class="section-title">Address</div>
+                    <div class="section-value">Moscow, Tverskaya St., 15</div>
+                </div>
+            </div>
+
+            <div class="footer-center">
+                <img src="img/Mono.png" class="footer-logo" alt="Reverie Hall">
+            </div>
+
+            <div class="footer-right">
+                <ul class="footer-links">
+                    <li><span class="bullet">☞</span><a href="pdf/requisites.pdf">Requisites</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/certificate.pdf">Sanitary Certificate</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/rules.pdf">House Rules</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/policy.pdf">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            © Reverie Hall. All rights reserved. 2026<br>18+
+        </div>
+    </footer>
+
+    <script src="js/burger.js"></script>
+    <script src="js/news.js"></script>
+</body>
+</html>

@@ -1,14 +1,24 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Velvet Folly — Menu</title>
+    <title>Reverie Hall — Menu</title>
     <link rel="stylesheet" href="css/menu.css">
 </head>
 <body>
     <header>
         <div class="header-inner">
+            <button class="burger-toggle" id="burgerToggle" aria-label="Open menu" aria-expanded="false" aria-controls="sideMenu">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+
+            <a href="index.html" class="header-logo">
+                <img src="img/Mono.png" alt="Reverie Hall">
+            </a>
+
             <nav class="nav-left">
                 <ul>
                     <li><a href="index.html">Home</a></li>
@@ -22,14 +32,14 @@
 
             <div class="nav-right">
                 <ul>
-                    <li><a href="#">Reviews</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
                 </ul>
                 <div class="dropdown">
                     <button class="btn contact-btn dropdown-toggle">Contact</button>
                     <div class="dropdown-content">
                         <div class="dropdown-divider">
                             <span class="dropdown-label">Phone</span>
-                            <a href="tel:+79658194210" class="dropdown-value">+7 965 819-42-10</a>
+                            <a href="tel:+79658887264" class="dropdown-value">+7 965 888-72-64</a>
                         </div>
                         <div class="dropdown-divider">
                             <span class="dropdown-label">Email</span>
@@ -37,238 +47,886 @@
                         </div>
                     </div>
                 </div>
-                <a href="#reservation" class="btn reservation-nav-btn">Reservation</a>
+                <a href="index.html#reservation" class="btn reservation-nav-btn">Reservation</a>
             </div>
         </div>
     </header>
 
-    <div class="menu_body">
-    <div class="container tranding">
-            <h3>Sections</h3>
-            <div class="food">
-                <div class="block">
-                    <img src="img/Soup.png" alt="Soups">
-                    <span>Soups</span>
-                    <ul class="menu-list">
-                        <li><span>French Onion Soup Gratinée</span><span class="dots"></span><span>890</span></li>
-                        <li><span>Bouillabaisse (Provençal Fish Stew)</span><span class="dots"></span><span>1250</span></li>
-                        <li><span>Pumpkin Velouté with Chestnuts</span><span class="dots"></span><span>790</span></li>
-                        <li><span>Cream of Cauliflower with Truffle Oil</span><span class="dots"></span><span>950</span></li>
-                        <li><span>Vichyssoise (Cold Leek & Potato)</span><span class="dots"></span><span>690</span></li>
-                        <li><span>Beef Consommé with Quenelles</span><span class="dots"></span><span>850</span></li>
-                        <li><span>Wild Mushroom Bisque</span><span class="dots"></span><span>890</span></li>
-                        <li><span>Sorrel Soup with Poached Egg</span><span class="dots"></span><span>780</span></li>
-                        <li><span>Green Pea Velouté with Mint</span><span class="dots"></span><span>820</span></li>
-                        <li><span>Provençal Tomato Soup with Basil</span><span class="dots"></span><span>750</span></li>
-                        <li><span>Saffron Seafood Soup</span><span class="dots"></span><span>1290</span></li>
-                        <li><span>Langoustine Bisque</span><span class="dots"></span><span>1350</span></li>
-                        <li><span>Porcini Mushroom Soup with Tarragon</span><span class="dots"></span><span>980</span></li>
-                        <li><span>Lyonnaise Onion Soup</span><span class="dots"></span><span>840</span></li>
-                        <li><span>Lentil Velouté with Smoked Duck</span><span class="dots"></span><span>920</span></li>
-                    </ul>
-                </div>
-                <div class="block">
-                    <img src="img/Meat.png" alt="Meat dishes">
-                   <span>Meat dishes</span>
-                   <ul class="menu-list">
-                        <li><span>Beef Bourguignon</span><span class="dots"></span><span>1450</span></li>
-                        <li><span>Duck Breast with Redcurrant Sauce</span><span class="dots"></span><span>1650</span></li>
-                        <li><span>Rack of Lamb with Herbes de Provence</span><span class="dots"></span><span>1890</span></li>
-                        <li><span>Veal Medallions with Marsala Sauce</span><span class="dots"></span><span>1750</span></li>
-                        <li><span>Tarragon & Mustard Chicken</span><span class="dots"></span><span>1450</span></li>
-                        <li><span>Ribeye Steak (Grilled)</span><span class="dots"></span><span>2390</span></li>
-                        <li><span>Provençal Veal Roast</span><span class="dots"></span><span>1680</span></li>
-                        <li><span>Pork Sauté with Apples & Calvados</span><span class="dots"></span><span>1520</span></li>
-                        <li><span>Pan-Seared Foie Gras</span><span class="dots"></span><span>1850</span></li>
-                        <li><span>Coq au Vin (Chicken in Red Wine)</span><span class="dots"></span><span>1790</span></li>
-                        <li><span>Cassoulet (White Bean & Meat Casserole)</span><span class="dots"></span><span>1750</span></li>
-                        <li><span>Chateaubriand Beef Fillet</span><span class="dots"></span><span>2550</span></li>
-                        <li><span>Milanese Veal Cutlet</span><span class="dots"></span><span>1850</span></li>
-                        <li><span>Steak Frites with Béarnaise</span><span class="dots"></span><span>1650</span></li>
-                        <li><span>Honey-Mustard Pork Loin</span><span class="dots"></span><span>1580</span></li>
-                   </ul>
-                </div>
-                <div class="block">
-                    <img src="img/Fish.png" alt="Fish dishes">
-                   <span>Fish dishes</span>
-                   <ul class="menu-list">
-                        <li><span>Dover Sole Meunière</span><span class="dots"></span><span>1350</span></li>
-                        <li><span>Turbot with Beurre Blanc Sauce</span><span class="dots"></span><span>1750</span></li>
-                        <li><span>Salmon with Champagne Sauce</span><span class="dots"></span><span>1400</span></li>
-                        <li><span>Scallops in Creamy Sauce</span><span class="dots"></span><span>1650</span></li>
-                        <li><span>Monkfish with Beurre Blanc</span><span class="dots"></span><span>1590</span></li>
-                        <li><span>Grilled Whole Sea Bream with Fennel</span><span class="dots"></span><span>1450</span></li>
-                        <li><span>Sturgeon Steak with White Wine Sauce</span><span class="dots"></span><span>1890</span></li>
-                        <li><span>Salmon Tartare</span><span class="dots"></span><span>1200</span></li>
-                        <li><span>Grilled Langoustines</span><span class="dots"></span><span>1590</span></li>
-                        <li><span>Bouillabaisse-style Seafood Stew</span><span class="dots"></span><span>1690</span></li>
-                        <li><span>"Sans-Culotte" Fish Fillet</span><span class="dots"></span><span>1420</span></li>
-                        <li><span>Lobster in Cognac Sauce</span><span class="dots"></span><span>3500</span></li>
-                        <li><span>Flounder with Caramelized Onions</span><span class="dots"></span><span>1290</span></li>
-                        <li><span>Moules Marinières (Mussels in White Wine)</span><span class="dots"></span><span>1150</span></li>
-                        <li><span>Grilled Tuna Steak</span><span class="dots"></span><span>1550</span></li>
-                   </ul>
-                </div>
-                <div class="block">
-                    <img src="img/Side.png" alt="Side dishes">
-                   <span>Side dishes</span>
-                   <ul class="menu-list">
-                        <li><span>Gratin Dauphinois (Potato Bake)</span><span class="dots"></span><span>590</span></li>
-                        <li><span>Mashed Potato with Nutmeg</span><span class="dots"></span><span>450</span></li>
-                        <li><span>Grilled Asparagus with Maltese Sauce</span><span class="dots"></span><span>750</span></li>
-                        <li><span>Braised Leeks with Tarragon</span><span class="dots"></span><span>550</span></li>
-                        <li><span>Zucchini & Tomato Gratin</span><span class="dots"></span><span>620</span></li>
-                        <li><span>Wild Mushroom Julienne</span><span class="dots"></span><span>680</span></li>
-                        <li><span>Pilaf Rice</span><span class="dots"></span><span>490</span></li>
-                        <li><span>Ratatouille</span><span class="dots"></span><span>590</span></li>
-                        <li><span>Rosemary French Fries</span><span class="dots"></span><span>420</span></li>
-                        <li><span>Stuffed Provençal Tomatoes</span><span class="dots"></span><span>650</span></li>
-                        <li><span>Glazed Vegetables (Beurre Glacé)</span><span class="dots"></span><span>580</span></li>
-                        <li><span>Layered Potato "Anna"</span><span class="dots"></span><span>520</span></li>
-                        <li><span>Vegetable Blanquette</span><span class="dots"></span><span>540</span></li>
-                        <li><span>Green Beans with Garlic & Olive Oil</span><span class="dots"></span><span>490</span></li>
-                        <li><span>Herbed Quinoa</span><span class="dots"></span><span>490</span></li>
-                   </ul>
-                </div>
-                <div class="block">
-                    <img src="img/Sause.png" alt="Sauces">
-                   <span>Sauces</span>
-                   <ul class="menu-list">
-                        <li><span>Béarnaise Sauce</span><span class="dots"></span><span>250</span></li>
-                        <li><span>Demi-Glace (Classic Meat Jus)</span><span class="dots"></span><span>220</span></li>
-                        <li><span>Marsala Sauce</span><span class="dots"></span><span>280</span></li>
-                        <li><span>Robert Sauce (Mustard & Onion)</span><span class="dots"></span><span>240</span></li>
-                        <li><span>Poivrade Sauce (Peppercorn & Cognac)</span><span class="dots"></span><span>280</span></li>
-                        <li><span>Noix Sauce (Walnut)</span><span class="dots"></span><span>260</span></li>
-                        <li><span>Mornay Sauce (Cheese Béchamel)</span><span class="dots"></span><span>230</span></li>
-                        <li><span>Champagne Sauce</span><span class="dots"></span><span>320</span></li>
-                        <li><span>Honey-Dijon Mustard Sauce</span><span class="dots"></span><span>220</span></li>
-                        <li><span>Soubise Sauce (Onion Purée)</span><span class="dots"></span><span>210</span></li>
-                        <li><span>Rémoulade Sauce (Caper Mayonnaise)</span><span class="dots"></span><span>210</span></li>
-                        <li><span>White Wine Sauce (Vin Blanc)</span><span class="dots"></span><span>260</span></li>
-                        <li><span>Provençal Mayonnaise</span><span class="dots"></span><span>190</span></li>
-                        <li><span>Diplomat Sauce (Tomato & Herbs)</span><span class="dots"></span><span>240</span></li>
-                        <li><span>Vieux Sauce (Caramelized Onion)</span><span class="dots"></span><span>250</span></li>
-                   </ul>
-                </div>
-                <div class="block">
-                    <img src="img/Salad.png" alt="Salads">
-                   <span>Salads</span>
-                   <ul class="menu-list">
-                        <li><span>Salade Niçoise (Tuna, Egg, Anchovy)</span><span class="dots"></span><span>950</span></li>
-                        <li><span>Lyonnaise Salad (Poached Egg & Bacon)</span><span class="dots"></span><span>870</span></li>
-                        <li><span>Goat Cheese & Beetroot Salad</span><span class="dots"></span><span>890</span></li>
-                        <li><span>Duck Breast, Apple & Walnut Salad</span><span class="dots"></span><span>1050</span></li>
-                        <li><span>Classic Caesar with Chicken & Anchovy</span><span class="dots"></span><span>920</span></li>
-                        <li><span>Tomato & Stracciatella Salad</span><span class="dots"></span><span>1000</span></li>
-                        <li><span>Crab, Avocado & Orange Salad</span><span class="dots"></span><span>1350</span></li>
-                        <li><span>Veal Carpaccio with Pesto</span><span class="dots"></span><span>990</span></li>
-                        <li><span>Julienne Salad</span><span class="dots"></span><span>750</span></li>
-                        <li><span>Provençal Vegetable Salad</span><span class="dots"></span><span>820</span></li>
-                        <li><span>Lobster Salad</span><span class="dots"></span><span>1550</span></li>
-                        <li><span>Roquefort, Pear & Walnut Salad</span><span class="dots"></span><span>880</span></li>
-                        <li><span>Toulouse Salad</span><span class="dots"></span><span>790</span></li>
-                        <li><span>Endive & Apple Salad</span><span class="dots"></span><span>690</span></li>
-                        <li><span>Warm Goat Cheese Salad (Chèvre Chaud)</span><span class="dots"></span><span>890</span></li>
-                   </ul>
-                </div>
-                <div class="block">
-                    <img src="img/Bread.png" alt="Bread and pastries">
-                   <span>Pastries and desserts</span>
-                   <ul class="menu-list">
-                        <li><span>Crème Brûlée</span><span class="dots"></span><span>750</span></li>
-                        <li><span>Tarte Tatin (Upside-Down Apple Pie)</span><span class="dots"></span><span>790</span></li>
-                        <li><span>Opéra Cake (Chocolate & Coffee)</span><span class="dots"></span><span>680</span></li>
-                        <li><span>Profiteroles with Vanilla Ice Cream</span><span class="dots"></span><span>690</span></li>
-                        <li><span>Mille-Feuille (Napoleon)</span><span class="dots"></span><span>1090</span></li>
-                        <li><span>Pecan Brownie</span><span class="dots"></span><span>620</span></li>
-                        <li><span>Fruit Fraisier Cake</span><span class="dots"></span><span>720</span></li>
-                        <li><span>Almond Croissant with Crème Pâtissière</span><span class="dots"></span><span>490</span></li>
-                        <li><span>Salted Caramel Brioche</span><span class="dots"></span><span>550</span></li>
-                        <li><span>Crêpes Suzette</span><span class="dots"></span><span>890</span></li>
-                        <li><span>Chocolate Fondant</span><span class="dots"></span><span>690</span></li>
-                        <li><span>Paris-Brest (Pistachio-Raspberry)</span><span class="dots"></span><span>600</span></li>
-                        <li><span>Petit Four Assortment (Macarons & Tartlets)</span><span class="dots"></span><span>850</span></li>
-                        <li><span>Crème Caramel</span><span class="dots"></span><span>680</span></li>
-                        <li><span>Cherry Clafoutis</span><span class="dots"></span><span>680</span></li>
-                   </ul>
-                </div>
-                <div class="block">
-                    <img src="img/Snack.png" alt="Snacks">
-                   <span>Snacks</span>
-                   <ul class="menu-list">
-                        <li><span>Artisanal Cheese Board</span><span class="dots"></span><span>950</span></li>
-                        <li><span>Charcuterie Board (Ham, Salami, Prosciutto)</span><span class="dots"></span><span>1050</span></li>
-                        <li><span>Herbed Olives</span><span class="dots"></span><span>450</span></li>
-                        <li><span>Marinated Artichokes with Lemon</span><span class="dots"></span><span>520</span></li>
-                        <li><span>Country Pâté with Cornichons & Toast</span><span class="dots"></span><span>890</span></li>
-                        <li><span>Smoked Salmon Tartines</span><span class="dots"></span><span>790</span></li>
-                        <li><span>Mini Leek Quiches</span><span class="dots"></span><span>690</span></li>
-                        <li><span>Smoked Salmon Platter</span><span class="dots"></span><span>750</span></li>
-                        <li><span>Mushroom Julienne with Cheese</span><span class="dots"></span><span>590</span></li>
-                        <li><span>Goat Cheese & Honey Crostini</span><span class="dots"></span><span>620</span></li>
-                        <li><span>Croque-Monsieur (Ham & Cheese Toastie)</span><span class="dots"></span><span>650</span></li>
-                        <li><span>Assorted Tartlets</span><span class="dots"></span><span>550</span></li>
-                        <li><span>Escargots in Garlic Herb Butter</span><span class="dots"></span><span>990</span></li>
-                        <li><span>Parma Ham with Melon</span><span class="dots"></span><span>890</span></li>
-                        <li><span>Pork Rillettes</span><span class="dots"></span><span>780</span></li>
-                   </ul>
-                </div>
-                <div class="block">
-                    <img src="img/Cold_drink.png" alt="Cold drink">
-                    <span>Cold drinks</span>
-                    <ul class="menu-list">
-                        <li><span>Classic Lemonade with Mint</span><span class="dots"></span><span>420</span></li>
-                        <li><span>Fresh Orange Juice</span><span class="dots"></span><span>480</span></li>
-                        <li><span>Fresh Grapefruit Juice</span><span class="dots"></span><span>480</span></li>
-                        <li><span>Cranberry Cooler</span><span class="dots"></span><span>390</span></li>
-                        <li><span>Iced Tea</span><span class="dots"></span><span>450</span></li>
-                        <li><span>Fresh Apple Juice</span><span class="dots"></span><span>430</span></li>
-                        <li><span>White Grape Juice</span><span class="dots"></span><span>460</span></li>
-                        <li><span>Red Grape Juice</span><span class="dots"></span><span>460</span></li>
-                        <li><span>Fresh Mango Juice</span><span class="dots"></span><span>490</span></li>
-                        <li><span>Virgin Mimosa</span><span class="dots"></span><span>550</span></li>
-                        <li><span>Carrot & Ginger Juice</span><span class="dots"></span><span>520</span></li>
-                        <li><span>Sparkling Mineral Water (0.5L)</span><span class="dots"></span><span>480</span></li>
-                        <li><span>Rosemary Grapefruit Lemonade</span><span class="dots"></span><span>490</span></li>
-                        <li><span>Apple & Celery Juice</span><span class="dots"></span><span>550</span></li>
-                        <li><span>Homemade Cold Lemonade</span><span class="dots"></span><span>420</span></li>
-                    </ul>
-                </div>
-                <div class="block">
-                    <img src="img/Hot_drink.png" alt="Hot drink">
-                   <span>Hot drinks</span>
-                   <ul class="menu-list">
-                        <li><span>Espresso</span><span class="dots"></span><span>350</span></li>
-                        <li><span>Americano</span><span class="dots"></span><span>400</span></li>
-                        <li><span>Cappuccino</span><span class="dots"></span><span>450</span></li>
-                        <li><span>Latte</span><span class="dots"></span><span>480</span></li>
-                        <li><span>Viennese Coffee (with Cream)</span><span class="dots"></span><span>520</span></li>
-                        <li><span>Mulled Wine (Red/White)</span><span class="dots"></span><span>590</span></li>
-                        <li><span>Hot Chocolate</span><span class="dots"></span><span>480</span></li>
-                        <li><span>English Breakfast Tea</span><span class="dots"></span><span>390</span></li>
-                        <li><span>Jasmine Tea</span><span class="dots"></span><span>390</span></li>
-                        <li><span>Earl Grey Tea</span><span class="dots"></span><span>420</span></li>
-                        <li><span>Mint & Honey Tea</span><span class="dots"></span><span>450</span></li>
-                        <li><span>Masala Chai</span><span class="dots"></span><span>490</span></li>
-                        <li><span>Herbal Infusion (Chamomile/Linden)</span><span class="dots"></span><span>420</span></li>
-                        <li><span>Ginger & Lemon Tea</span><span class="dots"></span><span>450</span></li>
-                        <li><span>Assam Strong Tea</span><span class="dots"></span><span>490</span></li>
-                   </ul>
-                </div>
-            </div>
+    <div class="side-menu-overlay" id="sideMenuOverlay"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+        <button class="side-menu-close" id="sideMenuClose" aria-label="Close menu">&times;</button>
+
+        <div class="side-menu-brand">
+            <img src="img/Mono.png" alt="Reverie Hall">
         </div>
-        <a href="#"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
+
+        <nav class="side-menu-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#" class="active">Menu</a></li>
+                <li><a href="interior.html">Interior</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="#">Reviews</a></li>
+            </ul>
+        </nav>
+
+        <div class="side-menu-contacts">
+            <div class="side-contact-item">
+                <span class="side-contact-label">Phone</span>
+                <a href="tel:+79658887264" class="side-contact-value">+7 965 888-72-64</a>
+            </div>
+            <div class="side-contact-item">
+                <span class="side-contact-label">Email</span>
+                <a href="mailto:Reverie.Hall@mail.ru" class="side-contact-value">Reverie.Hall@mail.ru</a>
+            </div>
+            <a href="index.html#reservation" class="btn reservation-nav-btn side-reservation-btn">Reservation</a>
+        </div>
+    </aside>
+
+    <div class="menu_body">
+
+        <div class="container tranding">
+            <h3>Menu</h3>
+            <a href="bell_rosemary.html"><div class="bell-btn"><img src="img/Bell.png" alt="Bell"></div></a>
+        </div>
+
+        <section class="menu-nav" id="menuNav">
+            <a href="#sec-soups" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Soup_nav.png" alt="Soups"></div>
+                <span class="menu-nav__title">Soups</span>
+            </a>
+            <a href="#sec-meat" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Meat_nav.png" alt="Meat Dishes"></div>
+                <span class="menu-nav__title">Meat Dishes</span>
+            </a>
+            <a href="#sec-fish" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Fish_nav.png" alt="Fish Dishes"></div>
+                <span class="menu-nav__title">Fish Dishes</span>
+            </a>
+            <a href="#sec-sides" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Side_nav.png" alt="Sides"></div>
+                <span class="menu-nav__title">Sides</span>
+            </a>
+            <a href="#sec-salads" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Salad_nav.png" alt="Salads"></div>
+                <span class="menu-nav__title">Salads</span>
+            </a>
+            <a href="#sec-snacks" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Snack_nav.png" alt="Appetisers"></div>
+                <span class="menu-nav__title">Appetisers</span>
+            </a>
+            <a href="#sec-desserts" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Desert_nav.png" alt="Desserts"></div>
+                <span class="menu-nav__title">Desserts</span>
+            </a>
+            <a href="#sec-cold" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Cold_nav.png" alt="Cold Drinks"></div>
+                <span class="menu-nav__title">Cold Drinks</span>
+            </a>
+            <a href="#sec-hot" class="menu-nav__item">
+                <div class="menu-nav__img"><img src="img/Hot_nav.png" alt="Hot Drinks"></div>
+                <span class="menu-nav__title">Hot Drinks</span>
+            </a>
+        </section>
+
+        <section class="dish-hero" id="dishHero">
+            <div class="dish-hero__frame"></div>
+            <div class="dish-hero__image">
+                <img id="heroImage" src="img/Soup1.jpg" alt="Signature dish">
+            </div>
+            <div class="dish-hero__info">
+                <h2 class="dish-hero__title" id="heroTitle">French Onion Soup Gratinée</h2>
+                <p class="dish-hero__desc" id="heroDesc">Classic French onion soup with caramelised onions and a Gruyère crust.</p>
+
+                <span class="dish-hero__label">Ingredients</span>
+                <div class="dish-hero__ingredients" id="heroIngredients"></div>
+
+                <div class="dish-hero__kbju" id="heroKbju">
+                    <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                    <div><span class="kbju-label">Protein</span><span class="kbju-value">18 g</span></div>
+                    <div><span class="kbju-label">Fat</span><span class="kbju-value">22 g</span></div>
+                    <div><span class="kbju-label">Carbs</span><span class="kbju-value">36 g</span></div>
+                </div>
+
+                <div class="dish-hero__price" id="heroPrice">890 ₽</div>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-soups">
+            <h3 class="menu-category__title">Soups</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="French Onion Soup Gratinée"
+                    data-desc="Classic French onion soup with caramelised onions and a Gruyère crust."
+                    data-ingredients="Rich beef broth|Caramelised yellow onions|Unsalted butter|Dry white wine|Toasted baguette slices|Grated Gruyère cheese"
+                    data-kbju="420|18|22|36"
+                    data-price="890 ₽" data-img="img/Soup1.jpg">
+                    <div class="menu-card__img"><img src="img/Soup1.jpg" alt="French Onion Soup"></div>
+                    <div class="menu-card__name">French Onion Soup Gratinée</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Rich beef broth</span><span>— Caramelised yellow onions</span><span>— Unsalted butter</span><span>— Dry white wine</span><span>— Toasted baguette slices</span><span>— Grated Gruyère cheese</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">22</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">36</span></div>
+                    </div>
+                    <div class="menu-card__price">890 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Bouillabaisse"
+                    data-desc="Marseille fish soup with saffron, served with rouille and croutons."
+                    data-ingredients="Fresh sea bass fillet|Black mussels|Tiger prawns|Squid rings|Ripe tomatoes|Saffron threads|Fennel bulb"
+                    data-kbju="380|32|16|22"
+                    data-price="1250 ₽" data-img="img/Soup2.jpg">
+                    <div class="menu-card__img"><img src="img/Soup2.jpg" alt="Bouillabaisse"></div>
+                    <div class="menu-card__name">Bouillabaisse</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Fresh sea bass fillet</span><span>— Black mussels</span><span>— Tiger prawns</span><span>— Squid rings</span><span>— Ripe tomatoes</span><span>— Saffron threads</span><span>— Fennel bulb</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">16</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">22</span></div>
+                    </div>
+                    <div class="menu-card__price">1250 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Crayfish Bisque"
+                    data-desc="Velvety cream soup made from crayfish shells with a touch of cognac."
+                    data-ingredients="Roasted crayfish shells|Heavy cream 33%|Cognac|Carrot|Yellow onion|Celery stalk|Tomato paste"
+                    data-kbju="450|20|32|18"
+                    data-price="1350 ₽" data-img="img/Soup3.jpg">
+                    <div class="menu-card__img"><img src="img/Soup3.jpg" alt="Crayfish Bisque"></div>
+                    <div class="menu-card__name">Crayfish Bisque</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Roasted crayfish shells</span><span>— Heavy cream 33%</span><span>— Cognac</span><span>— Carrot</span><span>— Yellow onion</span><span>— Celery stalk</span><span>— Tomato paste</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">450</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">20</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">18</span></div>
+                    </div>
+                    <div class="menu-card__price">1350 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Truffle Consommé"
+                    data-desc="Crystal-clear beef consommé with shaved black truffle."
+                    data-ingredients="Prime beef tenderloin|Chicken bones|Egg whites|Carrot|Yellow onion|Celery stalk|Fresh black truffle"
+                    data-kbju="280|26|12|8"
+                    data-price="980 ₽" data-img="img/Soup4.jpg">
+                    <div class="menu-card__img"><img src="img/Soup4.jpg" alt="Truffle Consommé"></div>
+                    <div class="menu-card__name">Truffle Consommé</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Prime beef tenderloin</span><span>— Chicken bones</span><span>— Egg whites</span><span>— Carrot</span><span>— Yellow onion</span><span>— Celery stalk</span><span>— Fresh black truffle</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">280</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">26</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">12</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">8</span></div>
+                    </div>
+                    <div class="menu-card__price">980 ₽</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-meat">
+            <h3 class="menu-category__title">Meat Dishes</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Rack of Lamb with Provencal Herbs"
+                    data-desc="Roasted rack of lamb with a crust of Provencal herbs. Served with Demi-glace sauce."
+                    data-ingredients="Rack of lamb|Fresh rosemary|Fresh thyme|Dried oregano|Garlic cloves|Extra virgin olive oil|Demi-glace sauce"
+                    data-kbju="620|48|42|4"
+                    data-price="1890 ₽" data-img="img/Meat1.jpg">
+                    <div class="menu-card__img"><img src="img/Meat1.jpg" alt="Rack of Lamb"></div>
+                    <div class="menu-card__name">Rack of Lamb</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Rack of lamb</span><span>— Fresh rosemary</span><span>— Fresh thyme</span><span>— Dried oregano</span><span>— Garlic cloves</span><span>— Extra virgin olive oil</span><span>— Demi-glace sauce</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">620</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">48</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">42</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">4</span></div>
+                    </div>
+                    <div class="menu-card__price">1890 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Coq au Vin"
+                    data-desc="Chicken braised in red Burgundy wine with mushrooms and bacon. Served with red wine sauce."
+                    data-ingredients="Farm-raised chicken|Red Burgundy wine|Button mushrooms|Smoked bacon lardons|Pearl onions|Carrot|Fresh thyme|Red wine sauce"
+                    data-kbju="580|42|32|12"
+                    data-price="1790 ₽" data-img="img/Meat2.jpg">
+                    <div class="menu-card__img"><img src="img/Meat2.jpg" alt="Coq au Vin"></div>
+                    <div class="menu-card__name">Coq au Vin</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Farm-raised chicken</span><span>— Red Burgundy wine</span><span>— Button mushrooms</span><span>— Smoked bacon lardons</span><span>— Pearl onions</span><span>— Carrot</span><span>— Fresh thyme</span><span>— Red wine sauce</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">580</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">42</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">12</span></div>
+                    </div>
+                    <div class="menu-card__price">1790 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Duck Confit"
+                    data-desc="Duck leg slow-cooked in its own fat, served with cherry sauce."
+                    data-ingredients="Duck leg|Rendered duck fat|Garlic cloves|Fresh thyme|Sea salt|Black pepper|Cherry sauce"
+                    data-kbju="680|38|54|6"
+                    data-price="1650 ₽" data-img="img/Meat3.jpg">
+                    <div class="menu-card__img"><img src="img/Meat3.jpg" alt="Duck Confit"></div>
+                    <div class="menu-card__name">Duck Confit</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Duck leg</span><span>— Rendered duck fat</span><span>— Garlic cloves</span><span>— Fresh thyme</span><span>— Sea salt</span><span>— Black pepper</span><span>— Cherry sauce</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">680</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">38</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">54</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">6</span></div>
+                    </div>
+                    <div class="menu-card__price">1650 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Beef Tartare"
+                    data-desc="Hand-chopped premium beef with capers and onion, egg yolk, served with tartar sauce."
+                    data-ingredients="Prime beef tenderloin|Capers|Shallot|Cornichons|Dijon mustard|Free-range egg yolk|Tartar sauce"
+                    data-kbju="480|36|32|6"
+                    data-price="1450 ₽" data-img="img/Meat4.jpg">
+                    <div class="menu-card__img"><img src="img/Meat4.jpg" alt="Beef Tartare"></div>
+                    <div class="menu-card__name">Beef Tartare</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Prime beef tenderloin</span><span>— Capers</span><span>— Shallot</span><span>— Cornichons</span><span>— Dijon mustard</span><span>— Free-range egg yolk</span><span>— Tartar sauce</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">480</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">36</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">6</span></div>
+                    </div>
+                    <div class="menu-card__price">1450 ₽</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-fish">
+            <h3 class="menu-category__title">Fish Dishes</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Coquilles Saint-Jacques"
+                    data-desc="Scallops baked in their shells with a creamy mushroom sauce."
+                    data-ingredients="Fresh scallops|Heavy cream|Gruyère cheese|Button mushrooms|Shallot|Dry white wine|Unsalted butter"
+                    data-kbju="520|34|36|10"
+                    data-price="1650 ₽" data-img="img/Fish1.jpg">
+                    <div class="menu-card__img"><img src="img/Fish1.jpg" alt="Coquilles Saint-Jacques"></div>
+                    <div class="menu-card__name">Coquilles Saint-Jacques</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Fresh scallops</span><span>— Heavy cream</span><span>— Gruyère cheese</span><span>— Button mushrooms</span><span>— Shallot</span><span>— Dry white wine</span><span>— Unsalted butter</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">520</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">34</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">36</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">10</span></div>
+                    </div>
+                    <div class="menu-card__price">1650 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Fish en Papillote"
+                    data-desc="White fish baked in parchment with lemon and rosemary."
+                    data-ingredients="Cod fillet|Fresh lemon|Fresh rosemary|Fresh thyme|Extra virgin olive oil|Dry white wine"
+                    data-kbju="380|42|18|6"
+                    data-price="1420 ₽" data-img="img/Fish2.jpg">
+                    <div class="menu-card__img"><img src="img/Fish2.jpg" alt="Fish en Papillote"></div>
+                    <div class="menu-card__name">Fish en Papillote</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Cod fillet</span><span>— Fresh lemon</span><span>— Fresh rosemary</span><span>— Fresh thyme</span><span>— Extra virgin olive oil</span><span>— Dry white wine</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">42</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">6</span></div>
+                    </div>
+                    <div class="menu-card__price">1420 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Sole Meunière"
+                    data-desc="Sole fillet pan-fried in butter with lemon and parsley."
+                    data-ingredients="Dover sole fillet|All-purpose flour|Unsalted butter|Fresh lemon|Flat-leaf parsley|Sea salt|Black pepper"
+                    data-kbju="460|38|28|12"
+                    data-price="1350 ₽" data-img="img/Fish3.jpg">
+                    <div class="menu-card__img"><img src="img/Fish3.jpg" alt="Sole Meunière"></div>
+                    <div class="menu-card__name">Sole Meunière</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Dover sole fillet</span><span>— All-purpose flour</span><span>— Unsalted butter</span><span>— Fresh lemon</span><span>— Flat-leaf parsley</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">460</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">38</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">28</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">12</span></div>
+                    </div>
+                    <div class="menu-card__price">1350 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Salmon Confit"
+                    data-desc="Salmon slow-cooked in olive oil, served with lemon and herbs."
+                    data-ingredients="Atlantic salmon|Extra virgin olive oil|Fresh thyme|Fresh rosemary|Garlic cloves|Fresh lemon|Sea salt|Black pepper"
+                    data-kbju="420|40|26|2"
+                    data-price="1400 ₽" data-img="img/Fish4.jpg">
+                    <div class="menu-card__img"><img src="img/Fish4.jpg" alt="Salmon Confit"></div>
+                    <div class="menu-card__name">Salmon Confit</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Atlantic salmon</span><span>— Extra virgin olive oil</span><span>— Fresh thyme</span><span>— Fresh rosemary</span><span>— Garlic cloves</span><span>— Fresh lemon</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">40</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">26</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">2</span></div>
+                    </div>
+                    <div class="menu-card__price">1400 ₽</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-sides">
+            <h3 class="menu-category__title">Sides</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Gratin Dauphinois"
+                    data-desc="Thinly sliced potatoes baked in cream and garlic."
+                    data-ingredients="Waxy potatoes|Heavy cream|Whole milk|Garlic cloves|Ground nutmeg|Unsalted butter"
+                    data-kbju="380|8|22|38"
+                    data-price="590 ₽" data-img="img/Side1.jpg">
+                    <div class="menu-card__img"><img src="img/Side1.jpg" alt="Gratin Dauphinois"></div>
+                    <div class="menu-card__name">Gratin Dauphinois</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Waxy potatoes</span><span>— Heavy cream</span><span>— Whole milk</span><span>— Garlic cloves</span><span>— Ground nutmeg</span><span>— Unsalted butter</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">8</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">22</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">38</span></div>
+                    </div>
+                    <div class="menu-card__price">590 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Ratatouille"
+                    data-desc="Baked courgette, aubergine and tomato spirals with herbs."
+                    data-ingredients="Courgette|Aubergine|Ripe tomatoes|Yellow onion|Garlic cloves|Fresh thyme|Extra virgin olive oil"
+                    data-kbju="220|5|12|24"
+                    data-price="590 ₽" data-img="img/Side2.jpg">
+                    <div class="menu-card__img"><img src="img/Side2.jpg" alt="Ratatouille"></div>
+                    <div class="menu-card__name">Ratatouille</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Courgette</span><span>— Aubergine</span><span>— Ripe tomatoes</span><span>— Yellow onion</span><span>— Garlic cloves</span><span>— Fresh thyme</span><span>— Extra virgin olive oil</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">220</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">5</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">12</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">24</span></div>
+                    </div>
+                    <div class="menu-card__price">590 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Green Beans"
+                    data-desc="Fresh green beans sautéed with garlic and olive oil."
+                    data-ingredients="Fresh green beans|Garlic cloves|Extra virgin olive oil|Sea salt|Black pepper"
+                    data-kbju="160|4|10|14"
+                    data-price="490 ₽" data-img="img/Side3.jpg">
+                    <div class="menu-card__img"><img src="img/Side3.jpg" alt="Green Beans"></div>
+                    <div class="menu-card__name">Green Beans</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Fresh green beans</span><span>— Garlic cloves</span><span>— Extra virgin olive oil</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">160</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">4</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">10</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">14</span></div>
+                    </div>
+                    <div class="menu-card__price">490 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Truffle Mashed Potatoes"
+                    data-desc="Smooth mashed potatoes with butter and black truffle."
+                    data-ingredients="Russet potatoes|Heavy cream|Unsalted butter|Fresh black truffle|Sea salt|Black pepper"
+                    data-kbju="340|6|20|34"
+                    data-price="680 ₽" data-img="img/Side4.jpg">
+                    <div class="menu-card__img"><img src="img/Side4.jpg" alt="Truffle Mashed Potatoes"></div>
+                    <div class="menu-card__name">Truffle Mashed Potatoes</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Russet potatoes</span><span>— Heavy cream</span><span>— Unsalted butter</span><span>— Fresh black truffle</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">340</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">6</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">20</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">34</span></div>
+                    </div>
+                    <div class="menu-card__price">680 ₽</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-salads">
+            <h3 class="menu-category__title">Salads</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Niçoise"
+                    data-desc="Salad with seared tuna, anchovies, green beans, egg and olives."
+                    data-ingredients="Seared tuna steak|Anchovy fillets|Green beans|Free-range egg|Kalamata olives|Cherry tomatoes|New potatoes|Extra virgin olive oil"
+                    data-kbju="420|28|26|18"
+                    data-price="950 ₽" data-img="img/Salad1.jpg">
+                    <div class="menu-card__img"><img src="img/Salad1.jpg" alt="Niçoise"></div>
+                    <div class="menu-card__name">Niçoise</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Seared tuna steak</span><span>— Anchovy fillets</span><span>— Green beans</span><span>— Free-range egg</span><span>— Kalamata olives</span><span>— Cherry tomatoes</span><span>— New potatoes</span><span>— Extra virgin olive oil</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">28</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">26</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">18</span></div>
+                    </div>
+                    <div class="menu-card__price">950 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Lyonnaise Salad"
+                    data-desc="Frisée salad with warm bacon, croutons and poached egg."
+                    data-ingredients="Curly frisée lettuce|Smoked bacon lardons|Poached egg|Sourdough croutons|Dijon mustard|Red wine vinegar|Extra virgin olive oil"
+                    data-kbju="380|18|28|14"
+                    data-price="870 ₽" data-img="img/Salad2.jpg">
+                    <div class="menu-card__img"><img src="img/Salad2.jpg" alt="Lyonnaise Salad"></div>
+                    <div class="menu-card__name">Lyonnaise Salad</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Curly frisée lettuce</span><span>— Smoked bacon lardons</span><span>— Poached egg</span><span>— Sourdough croutons</span><span>— Dijon mustard</span><span>— Red wine vinegar</span><span>— Extra virgin olive oil</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">28</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">14</span></div>
+                    </div>
+                    <div class="menu-card__price">870 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Géziers Salad"
+                    data-desc="Salad with duck liver, olives and crispy croutons."
+                    data-ingredients="Mixed salad leaves|Duck liver slices|Black olives|Crispy croutons|Extra virgin olive oil|Balsamic vinegar"
+                    data-kbju="440|20|32|16"
+                    data-price="990 ₽" data-img="img/Salad3.jpg">
+                    <div class="menu-card__img"><img src="img/Salad3.jpg" alt="Géziers Salad"></div>
+                    <div class="menu-card__name">Géziers Salad</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Mixed salad leaves</span><span>— Duck liver slices</span><span>— Black olives</span><span>— Crispy croutons</span><span>— Extra virgin olive oil</span><span>— Balsamic vinegar</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">440</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">20</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">32</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">16</span></div>
+                    </div>
+                    <div class="menu-card__price">990 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Panzanella Provençale"
+                    data-desc="Provencal salad with tomatoes, cucumber, olives and basil."
+                    data-ingredients="Ripe tomatoes|Cucumber|Black olives|Fresh basil|Red onion|Toasted croutons|Extra virgin olive oil|Red wine vinegar"
+                    data-kbju="280|6|18|22"
+                    data-price="820 ₽" data-img="img/Salad4.jpg">
+                    <div class="menu-card__img"><img src="img/Salad4.jpg" alt="Panzanella Provençale"></div>
+                    <div class="menu-card__name">Panzanella Provençale</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Ripe tomatoes</span><span>— Cucumber</span><span>— Black olives</span><span>— Fresh basil</span><span>— Red onion</span><span>— Toasted croutons</span><span>— Extra virgin olive oil</span><span>— Red wine vinegar</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">280</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">6</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">22</span></div>
+                    </div>
+                    <div class="menu-card__price">820 ₽</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-snacks">
+            <h3 class="menu-category__title">Appetisers</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Foie Gras Sandwiches"
+                    data-desc="Baguette toast with duck liver pâté and berry confit."
+                    data-ingredients="Toasted baguette|Foie gras pâté|Mixed berry confit|Unsalted butter|Sea salt|Black pepper"
+                    data-kbju="360|12|24|24"
+                    data-price="890 ₽" data-img="img/Snack1.jpg">
+                    <div class="menu-card__img"><img src="img/Snack1.jpg" alt="Foie Gras Sandwiches"></div>
+                    <div class="menu-card__name">Foie Gras Sandwiches</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Toasted baguette</span><span>— Foie gras pâté</span><span>— Mixed berry confit</span><span>— Unsalted butter</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">360</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">12</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">24</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">24</span></div>
+                    </div>
+                    <div class="menu-card__price">890 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Canapés"
+                    data-desc="Assorted mini appetisers on crispy toast."
+                    data-ingredients="Baguette slices|Aged cheese|Cured ham|Green olives|Cherry tomatoes|Duck pâté|Unsalted butter"
+                    data-kbju="320|14|20|22"
+                    data-price="750 ₽" data-img="img/Snack2.jpg">
+                    <div class="menu-card__img"><img src="img/Snack2.jpg" alt="Canapés"></div>
+                    <div class="menu-card__name">Canapés</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Baguette slices</span><span>— Aged cheese</span><span>— Cured ham</span><span>— Green olives</span><span>— Cherry tomatoes</span><span>— Duck pâté</span><span>— Unsalted butter</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">320</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">14</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">20</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">22</span></div>
+                    </div>
+                    <div class="menu-card__price">750 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Baked Camembert"
+                    data-desc="Camembert baked until soft with garlic, thyme and honey."
+                    data-ingredients="Camembert cheese|Garlic cloves|Fresh thyme|Acacia honey|Extra virgin olive oil"
+                    data-kbju="480|24|38|12"
+                    data-price="790 ₽" data-img="img/Snack3.jpg">
+                    <div class="menu-card__img"><img src="img/Snack3.jpg" alt="Baked Camembert"></div>
+                    <div class="menu-card__name">Baked Camembert</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Camembert cheese</span><span>— Garlic cloves</span><span>— Fresh thyme</span><span>— Acacia honey</span><span>— Extra virgin olive oil</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">480</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">24</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">38</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">12</span></div>
+                    </div>
+                    <div class="menu-card__price">790 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Exotic Mix"
+                    data-desc="Burgundy snails and frog legs in garlic-herb butter."
+                    data-ingredients="Burgundy snails|Frog legs|Garlic cloves|Flat-leaf parsley|Unsalted butter|Sea salt|Black pepper"
+                    data-kbju="420|28|30|8"
+                    data-price="1200 ₽" data-img="img/Snack4.jpg">
+                    <div class="menu-card__img"><img src="img/Snack4.jpg" alt="Exotic Mix"></div>
+                    <div class="menu-card__name">Exotic Mix</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Burgundy snails</span><span>— Frog legs</span><span>— Garlic cloves</span><span>— Flat-leaf parsley</span><span>— Unsalted butter</span><span>— Sea salt</span><span>— Black pepper</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">28</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">30</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">8</span></div>
+                    </div>
+                    <div class="menu-card__price">1200 ₽</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-desserts">
+            <h3 class="menu-category__title">Desserts</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Crème Brûlée"
+                    data-desc="Vanilla custard under a caramel crust."
+                    data-ingredients="Heavy cream|Free-range egg yolks|Caster sugar|Madagascar vanilla"
+                    data-kbju="380|6|24|34"
+                    data-price="750 ₽" data-img="img/Desert1.jpg">
+                    <div class="menu-card__img"><img src="img/Desert1.jpg" alt="Crème Brûlée"></div>
+                    <div class="menu-card__name">Crème Brûlée</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Heavy cream</span><span>— Free-range egg yolks</span><span>— Caster sugar</span><span>— Madagascar vanilla</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">380</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">6</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">24</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">34</span></div>
+                    </div>
+                    <div class="menu-card__price">750 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Millefeuille"
+                    data-desc="Puff pastry layered with pastry cream and berries."
+                    data-ingredients="Puff pastry sheets|Vanilla pastry cream|Fresh berries|Caster sugar|Icing sugar"
+                    data-kbju="420|8|26|38"
+                    data-price="1090 ₽" data-img="img/Desert2.jpg">
+                    <div class="menu-card__img"><img src="img/Desert2.jpg" alt="Millefeuille"></div>
+                    <div class="menu-card__name">Millefeuille</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Puff pastry sheets</span><span>— Vanilla pastry cream</span><span>— Fresh berries</span><span>— Caster sugar</span><span>— Icing sugar</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">420</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">8</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">26</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">38</span></div>
+                    </div>
+                    <div class="menu-card__price">1090 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Tarte Tatin"
+                    data-desc="Upside-down caramelised apple tart."
+                    data-ingredients="Golden apples|Caster sugar|Unsalted butter|Puff pastry|Ground cinnamon"
+                    data-kbju="360|4|18|48"
+                    data-price="790 ₽" data-img="img/Desert3.jpg">
+                    <div class="menu-card__img"><img src="img/Desert3.jpg" alt="Tarte Tatin"></div>
+                    <div class="menu-card__name">Tarte Tatin</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Golden apples</span><span>— Caster sugar</span><span>— Unsalted butter</span><span>— Puff pastry</span><span>— Ground cinnamon</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">360</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">4</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">48</span></div>
+                    </div>
+                    <div class="menu-card__price">790 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Macarons"
+                    data-desc="French almond macarons with various fillings."
+                    data-ingredients="Almond flour|Egg whites|Caster sugar|Heavy cream|Dark chocolate|Fresh berries"
+                    data-kbju="280|6|14|34"
+                    data-price="850 ₽" data-img="img/Desert4.jpg">
+                    <div class="menu-card__img"><img src="img/Desert4.jpg" alt="Macarons"></div>
+                    <div class="menu-card__name">Macarons</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Almond flour</span><span>— Egg whites</span><span>— Caster sugar</span><span>— Heavy cream</span><span>— Dark chocolate</span><span>— Fresh berries</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">280</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">6</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">14</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">34</span></div>
+                    </div>
+                    <div class="menu-card__price">850 ₽</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-cold">
+            <h3 class="menu-category__title">Cold Drinks</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="Mineral Water"
+                    data-desc="Still or sparkling mineral water."
+                    data-ingredients="Natural mineral water|Hypoallergenic food coloring"
+                    data-kbju="0|0|0|0"
+                    data-price="480 ₽" data-img="img/Cold1.jpg">
+                    <div class="menu-card__img"><img src="img/Cold1.jpg" alt="Mineral Water"></div>
+                    <div class="menu-card__name">Mineral Water</div>
+                    <div class="menu-card__ingredients"><span>— Natural mineral water</span><span>— Hypoallergenic food coloring</span></div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">0</span></div>
+                    </div>
+                    <div class="menu-card__price">480 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Juices"
+                    data-desc="Assorted juices: apple, cherry, orange, pomegranate, multifruit, grape, pineapple."
+                    data-ingredients="Apple juice|Cherry juice|Orange juice|Pomegranate juice|Multifruit juice|Grape juice|Pineapple juice"
+                    data-kbju="150|1|0|35"
+                    data-price="450 ₽" data-img="img/Cold2.jpg">
+                    <div class="menu-card__img"><img src="img/Cold2.jpg" alt="Juices"></div>
+                    <div class="menu-card__name">Juices</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Apple juice</span><span>— Cherry juice</span><span>— Orange juice</span><span>— Pomegranate juice</span><span>— Multifruit juice</span><span>— Grape juice</span><span>— Pineapple juice</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">150</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">1</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">35</span></div>
+                    </div>
+                    <div class="menu-card__price">450 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Citron Pressé"
+                    data-desc="Freshly squeezed lemon juice with sugar and water."
+                    data-ingredients="Fresh lemons|Caster sugar|Chilled water"
+                    data-kbju="90|1|0|22"
+                    data-price="420 ₽" data-img="img/Cold3.jpg">
+                    <div class="menu-card__img"><img src="img/Cold3.jpg" alt="Citron Pressé"></div>
+                    <div class="menu-card__name">Citron Pressé</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Fresh lemons</span><span>— Caster sugar</span><span>— Chilled water</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">90</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">1</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">22</span></div>
+                    </div>
+                    <div class="menu-card__price">420 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="French Wine"
+                    data-desc="Selection of French red, white and rosé wines."
+                    data-ingredients="French red wine|French white wine|French rosé wine"
+                    data-kbju="130|0|0|5"
+                    data-price="from 590 ₽" data-img="img/Cold4.jpg">
+                    <div class="menu-card__img"><img src="img/Cold4.jpg" alt="French Wine"></div>
+                    <div class="menu-card__name">French Wine</div>
+                    <div class="menu-card__ingredients">
+                        <span>— French red wine</span><span>— French white wine</span><span>— French rosé wine</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">130</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">5</span></div>
+                    </div>
+                    <div class="menu-card__price">from 590 ₽</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="menu-category" id="sec-hot">
+            <h3 class="menu-category__title">Hot Drinks</h3>
+            <div class="menu-grid">
+                <article class="menu-card"
+                    data-title="French Coffee"
+                    data-desc="Strong black coffee served in a silver pot."
+                    data-ingredients="Freshly ground coffee beans|Filtered water"
+                    data-kbju="5|0|0|0"
+                    data-price="350 ₽" data-img="img/Hot1.jpg">
+                    <div class="menu-card__img"><img src="img/Hot1.jpg" alt="French Coffee"></div>
+                    <div class="menu-card__name">French Coffee</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Freshly ground coffee beans</span><span>— Filtered water</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">5</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">0</span></div>
+                    </div>
+                    <div class="menu-card__price">350 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Mulled Wine"
+                    data-desc="Hot red or white wine with cinnamon, cloves, star anise and orange peel."
+                    data-ingredients="Red or white wine|Cinnamon sticks|Whole cloves|Star anise|Orange peel|Acacia honey"
+                    data-kbju="180|0|0|18"
+                    data-price="590 ₽" data-img="img/Hot2.jpg">
+                    <div class="menu-card__img"><img src="img/Hot2.jpg" alt="Mulled Wine"></div>
+                    <div class="menu-card__name">Mulled Wine</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Red or white wine</span><span>— Cinnamon sticks</span><span>— Whole cloves</span><span>— Star anise</span><span>— Orange peel</span><span>— Acacia honey</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">180</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">18</span></div>
+                    </div>
+                    <div class="menu-card__price">590 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Tea / Tisane"
+                    data-desc="Infusions of chamomile, linden, verbena, mint, black and green tea."
+                    data-ingredients="Chamomile flowers|Linden blossom|Verbena leaves|Fresh mint|Black tea leaves|Green tea leaves"
+                    data-kbju="3|0|0|1"
+                    data-price="390 ₽" data-img="img/Hot3.jpg">
+                    <div class="menu-card__img"><img src="img/Hot3.jpg" alt="Tea / Tisane"></div>
+                    <div class="menu-card__name">Tea / Tisane</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Chamomile flowers</span><span>— Linden blossom</span><span>— Verbena leaves</span><span>— Fresh mint</span><span>— Black tea leaves</span><span>— Green tea leaves</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">3</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">0</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">1</span></div>
+                    </div>
+                    <div class="menu-card__price">390 ₽</div>
+                </article>
+
+                <article class="menu-card"
+                    data-title="Hot Chocolate"
+                    data-desc="Thick Parisian hot chocolate made from dark cocoa."
+                    data-ingredients="Dark chocolate 70%|Whole milk|Heavy cream|Caster sugar"
+                    data-kbju="320|8|18|32"
+                    data-price="480 ₽" data-img="img/Hot4.jpg">
+                    <div class="menu-card__img"><img src="img/Hot4.jpg" alt="Hot Chocolate"></div>
+                    <div class="menu-card__name">Hot Chocolate</div>
+                    <div class="menu-card__ingredients">
+                        <span>— Dark chocolate 70%</span><span>— Whole milk</span><span>— Heavy cream</span><span>— Caster sugar</span>
+                    </div>
+                    <div class="menu-card__kbju">
+                        <div><span class="kbju-label">Kcal</span><span class="kbju-value">320</span></div>
+                        <div><span class="kbju-label">P</span><span class="kbju-value">8</span></div>
+                        <div><span class="kbju-label">F</span><span class="kbju-value">18</span></div>
+                        <div><span class="kbju-label">C</span><span class="kbju-value">32</span></div>
+                    </div>
+                    <div class="menu-card__price">480 ₽</div>
+                </article>
+            </div>
+        </section>
+
+    </div>
 
     <div class="section-divider"></div>
-    </div>
-   
+
     <footer>
         <div class="footer-content">
             <div class="footer-left">
                 <div class="footer-info">
                     <div class="section-title">Phone</div>
-                    <div class="section-value">+7 965 819-42-10</div>
+                    <div class="section-value">+7 965 888-72-64</div>
                 </div>
                 <div class="footer-info">
                     <div class="section-title">Working Hours</div>
@@ -289,11 +947,10 @@
 
             <div class="footer-right">
                 <ul class="footer-links">
-                    <li><span class="bullet">☞</span><a href="#">Requisites</a></li>
-                    <li><span class="bullet">☞</span><a href="#">Sanitary Certificate</a></li>
-                    <li><span class="bullet">☞</span><a href="#">House Rules</a></li>
-                    <li><span class="bullet">☞</span><a href="#">Privacy Policy</a></li>
-                    <li><span class="bullet">☞</span><a href="#">Personal Data Processing</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/requisites.pdf">Requisites</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/certificate.pdf">Sanitary Certificate</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/rules.pdf">House Rules</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/policy.pdf">Privacy Policy</a></li>
                 </ul>
             </div>
         </div>
@@ -302,40 +959,7 @@
         </div>
     </footer>
 
-    <div id="diamonds-container"></div>
-
-    <script>
-        function createDiamonds() {
-            const container = document.getElementById('diamonds-container');
-            container.innerHTML = '';
-            const diamondCount = 30;
-
-            for (let i = 0; i < diamondCount; i++) {
-                const diamond = document.createElement('div');
-                diamond.className = 'diamond';
-
-                const left = Math.random() * 100;
-                const duration = Math.random() * 14 + 10;
-                const delay = Math.random() * 25;
-                const opacity = Math.random() * 0.15 + 0.03;
-
-                diamond.style.left = left + '%';
-                diamond.style.animationDuration = duration + 's';
-                diamond.style.animationDelay = delay + 's';
-                diamond.style.opacity = opacity;
-
-                container.appendChild(diamond);
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', createDiamonds);
-
-        let resizeTimeout;
-        window.addEventListener('resize', function() {
-            clearTimeout(resizeTimeout);
-            resizeTimeout = setTimeout(createDiamonds, 500);
-        });
-    </script>
-
+    <script src="js/burger.js"></script>
+    <script src="js/menu-hero.js"></script>
 </body>
 </html>

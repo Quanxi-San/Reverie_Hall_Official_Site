@@ -3,12 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reverie Hall — The Paradise of Heretics</title>
+    <title>Reverie Hall - official website</title>
     <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
     <header>
         <div class="header-inner">
+            <button class="burger-toggle" id="burgerToggle" aria-label="Open menu" aria-expanded="false" aria-controls="sideMenu">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+
+            <a href="index.html" class="header-logo">
+                <img src="img/Mono.png" alt="Reverie Hall">
+            </a>
             <nav class="nav-left">
                 <ul>
                     <li><a href="#" class="active">Home</a></li>
@@ -22,14 +31,14 @@
 
             <div class="nav-right">
                 <ul>
-                    <li><a href="#">Reviews</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
                 </ul>
                 <div class="dropdown">
                     <button class="btn contact-btn dropdown-toggle">Contact</button>
                     <div class="dropdown-content">
                         <div class="dropdown-divider">
                             <span class="dropdown-label">Phone</span>
-                            <a href="tel:+79658194210" class="dropdown-value">+7 965 819-42-10</a>
+                            <a href="tel:+79658887264" class="dropdown-value">+7 965 888-72-64</a>
                         </div>
                         <div class="dropdown-divider">
                             <span class="dropdown-label">Email</span>
@@ -42,6 +51,39 @@
         </div>
     </header>
 
+    <div class="side-menu-overlay" id="sideMenuOverlay"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+        <button class="side-menu-close" id="sideMenuClose" aria-label="Close menu">&times;</button>
+
+        <div class="side-menu-brand">
+            <img src="img/Mono.png" alt="Reverie Hall">
+        </div>
+
+        <nav class="side-menu-nav">
+            <ul>
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="interior.html">Interior</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="#">Reviews</a></li>
+            </ul>
+        </nav>
+
+        <div class="side-menu-contacts">
+            <div class="side-contact-item">
+                <span class="side-contact-label">Phone</span>
+                <a href="tel:+79658887264" class="side-contact-value">+7 965 888-72-64</a>
+            </div>
+            <div class="side-contact-item">
+                <span class="side-contact-label">Email</span>
+                <a href="mailto:Reverie.Hall@mail.ru" class="side-contact-value">Reverie.Hall@mail.ru</a>
+            </div>
+            <a href="#reservation" class="btn reservation-nav-btn side-reservation-btn">Reservation</a>
+        </div>
+    </aside>
+
     <section class="hero-section" id="home">
         <div class="hero-background">
             <img src="img/face_img.png" alt="Reverie Hall" class="hero-bg-image">
@@ -50,7 +92,7 @@
             <img src="img/logo.png" class="img-logo" alt="Reverie Hall Logo">
         </div>
         <div class="hero-content">
-            <h3 class="hero-subtitle">Restaurant · Theater</h3>
+            <span class="hero-subtitle">Restaurant · Theater</span>
             <h1 class="hero-title">Reverie Hall</h1>
             <p class="hero-description">Welcome to the dinner party that will never end</p>
             <a href="#reservation" class="btn hero-btn">Book a table</a>
@@ -58,9 +100,12 @@
     </section>
 
     <section class="nav-blocks-section">
+        <div class="reservation-header">
+            <h3>Navigation</h3>
+        </div>
         <div class="container-tranding">
             <div class="block">
-                <a href="#">
+                <a href="about.html">
                     <span class="block-title">About us</span>
                     <img src="img/About.png" alt="About">
                     <span class="block-link">Learn More ⤐</span>
@@ -74,23 +119,23 @@
                 </a>
             </div>
             <div class="block">
-                <a href="#">
+                <a href="interior.html">
                     <span class="block-title">Interior</span>
                     <img src="img/Interior.png" alt="Interior">
                     <span class="block-link">View Photos ⤐</span>
                 </a>
             </div>
-		<div class="block">
-                <a href="#">
+            <div class="block">
+                <a href="news.html">
                     <span class="block-title">News</span>
-                    <img src="img/Bestiary.png" alt="Bestiary">
+                    <img src="img/Bestiary.png" alt="News">
                     <span class="block-link">Check the innovations ⤐</span>
                 </a>
             </div>
             <div class="block">
-                <a href="#">
+                <a href="delivery.html">
                     <span class="block-title">Delivery</span>
-                    <img src="img/Archive.png" alt="Archive">
+                    <img src="img/Archive.png" alt="Delivery">
                     <span class="block-link">Order delivery ⤐</span>
                 </a>
             </div>
@@ -99,33 +144,40 @@
 
     <div class="section-divider"></div>
 
+    <main>
     <section class="reservation-section" id="reservation">
         <div class="reservation-header">
             <h3>Secure Your Place</h3>
-            <p class="reservation-subtitle">Reserve your place in the world of velvet folly</p>
+            <p class="reservation-subtitle">Reserve your place in the world of vampire aesthetic</p>
         </div>
 
         <form class="reservation-form" id="reservation-form">
             <div class="form-row">
                 <div class="form-group">
-                    <input type="text" placeholder="Full Name" required>
+                    <label for="fullName">Full Name</label>
+                    <input type="text" placeholder="Enter your full name" required>
                 </div>
                 <div class="form-group">
-                    <input type="email" placeholder="Email Address" required>
+                    <label for="email">Email</label>
+                    <input type="email" placeholder="yourmail@mail.com" required>
                 </div>
                 <div class="form-group">
-                    <input type="tel" placeholder="Phone Number" required>
+                    <label for="tel">Telephone</label>
+                    <input type="tel" placeholder="+7 (___) ___-__-__" required>
                 </div>
             </div>
 
             <div class="form-row">
                 <div class="form-group">
-                    <input type="date" required>
+                    <label for="date">Date</label>
+                    <input type="date" placeholder="dd.mm.yyyy" required>
                 </div>
                 <div class="form-group">
-                    <input type="time" required>
+                    <label for="time">Time</label>
+                    <input type="time" placeholder="hh:mm" required>
                 </div>
                 <div class="form-group">
+                    <label for="form-group">Guests nember</label>
                     <input type="number" placeholder="Guests (max - 6)" min="1" max="6" required>
                 </div>
             </div>
@@ -176,12 +228,12 @@
                     <div class="terms-checkbox">
                         <input type="checkbox" id="terms" required>
                         <label for="terms">
-                            I have read and agree to the 
-                            <a href="#" class="terms-link">House Rules</a>
+                            I have read and agree to the
+                            <a href="pdf/rules.pdf" class="terms-link">House Rules</a>
                         </label>
                     </div>
                     <div class="terms-text">
-                        I confirm that I understand: everything that takes place is a theatrical performance, 
+                        I confirm that I understand: everything that takes place is a theatrical performance,
                         and all characters are actors.
                     </div>
                 </div>
@@ -190,26 +242,27 @@
             <button type="submit" class="btn reservation-btn">Summon the Reservation</button>
         </form>
     </section>
+    </main>
 
     <div class="section-divider"></div>
 
     <section class="map-section">
         <div class="map-header">
             <h3>Find Us</h3>
-            <p class="map-subtitle">Tverskaya St., 15</p>
+            <p class="map-subtitle">Saint-Petersburg, Engels Avenue, 75</p>
         </div>
         <div class="map-wrapper">
-            <iframe 
-                src="https://yandex.ru/map-widget/v1/?ll=37.607764%2C55.761631&z=17&pt=37.607764%2C55.761631&source=constructor&mode=map&whatshere%5Bpoint%5D=37.607764%2C55.761631&whatshere%5Bzoom%5D=17" 
-                width="100%" 
-                height="100%" 
+            <iframe
+                src="https://yandex.ru/map-widget/v1/?ll=30.320575%2C60.023484&z=17&pt=30.320575%2C60.023484&source=constructor&mode=map&whatshere%5Bpoint%5D=30.320575%2C60.023484&whatshere%5Bzoom%5D=17"
+                width="100%"
+                height="100%"
                 frameborder="0"
                 allowfullscreen>
             </iframe>
         </div>
     </section>
 
-    <a href="#"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
+    <a href="bell_jean.html"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
 
     <div class="section-divider"></div>
 
@@ -218,7 +271,7 @@
             <div class="footer-left">
                 <div class="footer-info">
                     <div class="section-title">Phone</div>
-                    <div class="section-value">+7 965 819-42-10</div>
+                    <div class="section-value">+7 965 888-72-64</div>
                 </div>
                 <div class="footer-info">
                     <div class="section-title">Working Hours</div>
@@ -229,7 +282,7 @@
                 </div>
                 <div class="footer-info">
                     <div class="section-title">Address</div>
-                    <div class="section-value">Moscow, Tverskaya St., 15</div>
+                    <div class="section-value">Saint-Petersburg, Engels Avenue, 75</div>
                 </div>
             </div>
 
@@ -239,84 +292,19 @@
 
             <div class="footer-right">
                 <ul class="footer-links">
-                    <li><span class="bullet">☞</span><a href="#">Requisites</a></li>
-                    <li><span class="bullet">☞</span><a href="#">Sanitary Certificate</a></li>
-                    <li><span class="bullet">☞</span><a href="#">House Rules</a></li>
-                    <li><span class="bullet">☞</span><a href="#">Privacy Policy</a></li>
-                    <li><span class="bullet">☞</span><a href="#">Personal Data Processing</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/requisites.pdf">Requisites</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/certificate.pdf">Sanitary Certificate</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/rules.pdf">House Rules</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/policy.pdf">Privacy Policy</a></li>
                 </ul>
             </div>
         </div>
+
         <div class="footer-copyright">
             © Reverie Hall. All rights reserved. 2026<br>18+
         </div>
     </footer>
 
-    <div id="diamonds-container"></div>
-
-    <script>
-        function createDiamonds() {
-            const container = document.getElementById('diamonds-container');
-            container.innerHTML = '';
-            const diamondCount = 25;
-            
-            for (let i = 0; i < diamondCount; i++) {
-                const diamond = document.createElement('div');
-                diamond.className = 'diamond';
-                
-                const left = Math.random() * 100;
-                const duration = Math.random() * 14 + 10;
-                const delay = Math.random() * 25;
-                const opacity = Math.random() * 0.15 + 0.03;
-                
-                diamond.style.left = left + '%';
-                diamond.style.animationDuration = duration + 's';
-                diamond.style.animationDelay = delay + 's';
-                diamond.style.opacity = opacity;
-                
-                container.appendChild(diamond);
-            }
-        }
-        
-        document.addEventListener('DOMContentLoaded', function() {
-            createDiamonds();
-            
-            const form = document.getElementById('reservation-form');
-            
-            form.addEventListener('submit', function(e) {
-                e.preventDefault();
-                
-                // Clear all form fields
-                const inputs = form.querySelectorAll('input, select, textarea');
-                inputs.forEach(input => {
-                    if (input.type !== 'checkbox' && input.type !== 'radio') {
-                        input.value = '';
-                    } else if (input.type === 'checkbox') {
-                        input.checked = false;
-                    } else if (input.type === 'radio') {
-                        // Reset radio to first option (0h)
-                        if (input.value === '0') {
-                            input.checked = true;
-                        } else {
-                            input.checked = false;
-                        }
-                    }
-                });
-                
-                // Reset select to default
-                const select = form.querySelector('select');
-                if (select) {
-                    select.selectedIndex = 0;
-                }
-            });
-
-        });
-        
-        let resizeTimeout;
-        window.addEventListener('resize', function() {
-            clearTimeout(resizeTimeout);
-            resizeTimeout = setTimeout(createDiamonds, 500);
-        });
-    </script>
+    <script src="js/burger.js"></script>
 </body>
 </html>

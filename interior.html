@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0808">
+    <title>Reverie Hall — Interior</title>
+    <link rel="stylesheet" href="css/interior.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <button class="burger-toggle" id="burgerToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="sideMenu">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+            <a href="index.html" class="header-logo">
+                <img src="img/Mono.png" alt="Reverie Hall">
+            </a>
+            <nav class="nav-left">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="interior.html" class="active">Interior</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li><a href="news.html">News</a></li>
+                </ul>
+            </nav>
+            <div class="nav-right">
+                <ul>
+                    <li><a href="reviews.html">Reviews</a></li>
+                </ul>
+                <div class="dropdown">
+                    <button class="btn contact-btn dropdown-toggle" type="button">Contact</button>
+                    <div class="dropdown-content">
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Phone</span>
+                            <a href="tel:+79658887264" class="dropdown-value">+7 965 888-72-64</a>
+                        </div>
+                        <div class="dropdown-divider">
+                            <span class="dropdown-label">Email</span>
+                            <a href="mailto:Reverie.Hall@mail.ru" class="dropdown-value">Reverie.Hall@mail.ru</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="index.html#reservation" class="btn reservation-nav-btn">Reservation</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="side-menu-overlay" id="sideMenuOverlay"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+        <button class="side-menu-close" id="sideMenuClose" aria-label="Закрыть меню">&times;</button>
+        <div class="side-menu-brand"><img src="img/Mono.png" alt="Reverie Hall"></div>
+        <nav class="side-menu-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="interior.html" class="active">Interior</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+        </nav>
+        <div class="side-menu-contacts">
+            <div class="side-contact-item">
+                <span class="side-contact-label">Phone</span>
+                <a href="tel:+79658887264" class="side-contact-value">+7 965 888-72-64</a>
+            </div>
+            <div class="side-contact-item">
+                <span class="side-contact-label">Email</span>
+                <a href="mailto:Reverie.Hall@mail.ru" class="side-contact-value">Reverie.Hall@mail.ru</a>
+            </div>
+            <a href="index.html#reservation" class="btn reservation-nav-btn side-reservation-btn">Reservation</a>
+        </div>
+    </aside>
+
+    <main class="interior-page">
+        <section class="floor-section">
+            <div class="floor-card">
+                <div class="floor-image-wrap">
+                    <img src="img/interior/plan.png" alt="Floor plan">
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="interior-gallery">
+                <figure class="gallery-card">
+                    <figcaption class="gallery-caption">The Grand Hall</figcaption>
+                    <div class="gallery-image">
+                        <img src="img/interior/interior-01-grand-hall.jpg" alt="The Grand Hall">
+                    </div>
+                </figure>
+                <figure class="gallery-card">
+                    <figcaption class="gallery-caption">A Table for Two</figcaption>
+                    <div class="gallery-image">
+                        <img src="img/interior/interior-08.jpg" alt="A Table for Two">
+                    </div>
+                </figure>
+                <figure class="gallery-card">
+                    <figcaption class="gallery-caption">The Velvet Lounge</figcaption>
+                    <div class="gallery-image">
+                        <img src="img/interior/interior-03.jpg" alt="The Velvet Lounge">
+                    </div>
+                </figure>
+                <figure class="gallery-card">
+                    <figcaption class="gallery-caption">The Bar</figcaption>
+                    <div class="gallery-image">
+                        <img src="img/interior/interior-06.jpg" alt="The Bar">
+                    </div>
+                </figure>
+                <figure class="gallery-card">
+                    <figcaption class="gallery-caption">The Reading Corner</figcaption>
+                    <div class="gallery-image">
+                        <img src="img/interior/interior-04.jpg" alt="The Reading Corner">
+                    </div>
+                </figure>
+                <figure class="gallery-card">
+                    <figcaption class="gallery-caption">The Upper Gallery</figcaption>
+                    <div class="gallery-image">
+                        <img src="img/interior/interior-02.jpg" alt="The Upper Gallery">
+                    </div>
+                </figure>
+                <figure class="gallery-card">
+                    <figcaption class="gallery-caption">The Gallery Corridor</figcaption>
+                    <div class="gallery-image">
+                        <img src="img/interior/interior-07.jpg" alt="The Gallery Corridor">
+                    </div>
+                </figure>
+                <figure class="gallery-card">
+                    <figcaption class="gallery-caption">The Grand Staircase</figcaption>
+                    <div class="gallery-image">
+                        <img src="img/interior/interior-05.jpg" alt="The Grand Staircase">
+                    </div>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <a href="bell_vivian.html"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="footer-info"><div class="section-title">Phone</div><div class="section-value">+7 965 888-72-64</div></div>
+                <div class="footer-info"><div class="section-title">Working Hours</div><div class="section-value"><span>MON-THU: 11:00 — 21:00</span><span>FRI-SUN: 12:00 — 21:00</span></div></div>
+                <div class="footer-info"><div class="section-title">Address</div><div class="section-value">Moscow, Tverskaya St., 15</div></div>
+            </div>
+            <div class="footer-center"><img src="img/Mono.png" class="footer-logo" alt="Reverie Hall"></div>
+            <div class="footer-right">
+                <ul class="footer-links">
+                    <li><span class="bullet">☞</span><a href="pdf/requisites.pdf">Requisites</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/certificate.pdf">Sanitary Certificate</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/rules.pdf">House Rules</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/policy.pdf">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copyright">© Reverie Hall. All rights reserved. 2026<br>18+</div>
+    </footer>
+
+    <script src="js/burger.js"></script>
+</body>
+</html>

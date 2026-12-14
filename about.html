@@ -3,12 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Velvet Folly — Menu</title>
-    <link rel="stylesheet" href="css/menu.css">
+    <title>Reverie Hall — About Us</title>
+    <link rel="stylesheet" href="css/about.css">
 </head>
 <body>
     <header>
         <div class="header-inner">
+            <button class="burger-toggle" id="burgerToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="sideMenu">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+
+            <a href="index.html" class="header-logo">
+                <img src="img/Mono.png" alt="Reverie Hall">
+            </a>
+
             <nav class="nav-left">
                 <ul>
                     <li><a href="index.html">Home</a></li>
@@ -22,14 +32,14 @@
 
             <div class="nav-right">
                 <ul>
-                    <li><a href="#">Reviews</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
                 </ul>
                 <div class="dropdown">
                     <button class="btn contact-btn dropdown-toggle">Contact</button>
                     <div class="dropdown-content">
                         <div class="dropdown-divider">
                             <span class="dropdown-label">Phone</span>
-                            <a href="tel:+79658194210" class="dropdown-value">+7 965 819-42-10</a>
+                            <a href="tel:+79658194210" class="dropdown-value">+7 965 888-72-64</a>
                         </div>
                         <div class="dropdown-divider">
                             <span class="dropdown-label">Email</span>
@@ -37,23 +47,105 @@
                         </div>
                     </div>
                 </div>
-                <a href="#reservation" class="btn reservation-nav-btn">Reservation</a>
+                <a href="index.html#reservation" class="btn reservation-nav-btn">Reservation</a>
             </div>
         </div>
     </header>
 
+    <div class="side-menu-overlay" id="sideMenuOverlay"></div>
+    <aside class="side-menu" id="sideMenu" aria-hidden="true">
+        <button class="side-menu-close" id="sideMenuClose" aria-label="Закрыть меню">&times;</button>
 
-        <a href="#"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
+        <div class="side-menu-brand">
+            <img src="img/Mono.png" alt="Reverie Hall">
+        </div>
+
+        <nav class="side-menu-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#" class="active">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="interior.html">Interior</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="#">Reviews</a></li>
+            </ul>
+        </nav>
+
+        <div class="side-menu-contacts">
+            <div class="side-contact-item">
+                <span class="side-contact-label">Phone</span>
+                <a href="tel:+79658887264" class="side-contact-value">+7 965 888-72-64</a>
+            </div>
+            <div class="side-contact-item">
+                <span class="side-contact-label">Email</span>
+                <a href="mailto:Reverie.Hall@mail.ru" class="side-contact-value">Reverie.Hall@mail.ru</a>
+            </div>
+            <a href="index.html#reservation" class="btn reservation-nav-btn side-reservation-btn">Reservation</a>
+        </div>
+    </aside>
+
+<div class="blocks-container">
+
+        <div class="block">
+            <div class="b-text">
+            <h2 class="b-name">History of the Founding</h2>
+            <p>Reverie Hall is an immersive restaurant‑theater located in a historic building at 75 Engels Avenue, Saint‑Petersburg. The establishment opened in 2014 as a joint project by Felix Kranken and Alex Rowan. The idea emerged after the restoration of a former 19th‑century nobleman’s mansion: the preserved vaults, stucco work and stained‑glass windows inspired Alex — the project’s designer and an avid historian — to create an establishment that reflects the old era of ruined romanticism. Initially, the hall was designed for only 8 guests and was more akin to the chamber format of a “dinner in a castle.” However, after the first series of private showings, it became clear that the concept required more space. In 2018, a renovation was carried out: a box was added on the second tier, and the hall’s total capacity increased to 48 people. Today, Reverie Hall combines French cuisine, live music, and theatrical elements, remaining one of the most unusual gastronomic spaces in the city on the Neva.</p>
+            </div>
+            <div class="b-pic">
+            <img src="img/history.png" alt="Reverie Hall historic interior">
+            <figcaption>Interior of the mansion</figcaption>
+            </div>
+        </div>
+
+        <div class="block reverse">
+        <div class="b-text">
+            <h2 class="b-name">About the Owners</h2>
+            <p>Reverie Hall was founded in 2014 by two people — Felix Kranken and Alex Rowan. Both have passed away, and today the establishment operates as a legacy of their shared project, managed by the team they assembled when it opened.</p>
+            <p><em>Felix Kranken (1962–2019) was the founder and ideological inspirer of Reverie Hall. He avoided public interviews and preferred to remain in the shadows, yet it was he who conceived the idea of combining gastronomy with theatrical convention. Before the restaurant opened, Felix restored historical interiors and collected antiques, which largely determined the appearance of the establishment. He passed away in 2019 at the age of 57, shortly after the launch. His contribution is honoured by a portrait in the lobby and the preservation of all his authorial design solutions.</em></p>
+            <p><em>Alex Rowan (1968–2016) was a co-founder, architect and designer. Born in Moscow, he graduated from the Moscow Architectural Institute and worked in a workshop restoring cultural heritage sites. He met Felix during the restoration of the mansion on Tverskaya Street — the future Reverie Hall building. Alex passed away in 2016 at the age of 48; officially he is listed as missing. In his memory, the box on the second floor was renamed “Rowan’s Box,” and some of his drawings are periodically displayed in the lobby.</em></p>
+            </div>
+            <div class="b-pic">
+                <img src="img/owner.png" alt="Portrait of the founder">
+                <figcaption>Felix Kranken and Alex Rowan. 1987</figcaption>
+            </div>
+        </div>
+
+    <div class="block">
+        <div class="b-text">
+            <h2 class="b-name">The Team</h2>
+            <p>The staff at Reverie Hall consists of 24 people. These include chefs, waiters, bartenders, hall administrators, technical staff, and musicians. The average length of service of the staff at the establishment is 6 years, which is a high figure for the restaurant industry. The head chef has experience working in restaurants in France and Italy and has been awarded a diploma “For Contribution to the Development of Gastronomic Culture” by the local guild of chefs. The hall team has undergone special training in “immersive service”: the staff do not just serve customers; they participate in stage miniatures while maintaining a professional distance. Over the course of the restaurant’s operation, the staff has undergone only minor changes since it opened.</p>
+        </div>
+        <div class="b-pic">
+            <img src="img/team.png" alt="Reverie Hall team">
+            <figcaption>The team of the establishment</figcaption>
+        </div>
+    </div>
+
+    <div class="block reverse">
+    <div class="b-text">
+        <h2 class="b-name">Awards and Recognition</h2>
+        <p>During its operation, Reverie Hall received a number of professional awards. In 2022, the establishment was included in the top 10 “Most Atmospheric Restaurants in Moscow” according to the “Gastronomy and Style” magazine. In 2023, it was a laureate of the “Theatre of Taste” award in the “Best Immersive Project of the Year” category. In 2024, the chef was awarded a gold medal at the “Chef à la Russe” competition. It is worth noting separately that Reverie Hall does not strive for mass rankings: the establishment fundamentally does not participate in online voting and does not buy places on the lists. All awards were received based on the decision of a professional jury.</p>
+    </div>
+    <div class="b-pic">
+        <img src="img/awards.png" alt="Awards and recognition">
+        <figcaption>Felix Kranken receives the “Fire in the Eyes” award for his contribution and enthusiasm in the field of gastronomy development. 2017</figcaption>
+    </div>
+    </div>
+</div>
+
+
+    <a href="bell_archibald.html"><div class="bell-btn"><img src="img/bell.png" alt="Bell"></div></a>
 
     <div class="section-divider"></div>
     </div>
-   
+
     <footer>
         <div class="footer-content">
             <div class="footer-left">
                 <div class="footer-info">
                     <div class="section-title">Phone</div>
-                    <div class="section-value">+7 965 819-42-10</div>
+                    <div class="section-value">+7 965 888-72-64</div>
                 </div>
                 <div class="footer-info">
                     <div class="section-title">Working Hours</div>
@@ -74,11 +166,10 @@
 
             <div class="footer-right">
                 <ul class="footer-links">
-                    <li><span class="bullet">☞</span><a href="#">Requisites</a></li>
-                    <li><span class="bullet">☞</span><a href="#">Sanitary Certificate</a></li>
-                    <li><span class="bullet">☞</span><a href="#">House Rules</a></li>
-                    <li><span class="bullet">☞</span><a href="#">Privacy Policy</a></li>
-                    <li><span class="bullet">☞</span><a href="#">Personal Data Processing</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/requisites.pdf">Requisites</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/certificate.pdf">Sanitary Certificate</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/rules.pdf">House Rules</a></li>
+                    <li><span class="bullet">☞</span><a href="pdf/privacy.pdf">Privacy Policy</a></li>
                 </ul>
             </div>
         </div>
@@ -87,40 +178,6 @@
         </div>
     </footer>
 
-    <div id="diamonds-container"></div>
-
-    <script>
-        function createDiamonds() {
-            const container = document.getElementById('diamonds-container');
-            container.innerHTML = '';
-            const diamondCount = 30;
-
-            for (let i = 0; i < diamondCount; i++) {
-                const diamond = document.createElement('div');
-                diamond.className = 'diamond';
-
-                const left = Math.random() * 100;
-                const duration = Math.random() * 14 + 10;
-                const delay = Math.random() * 25;
-                const opacity = Math.random() * 0.15 + 0.03;
-
-                diamond.style.left = left + '%';
-                diamond.style.animationDuration = duration + 's';
-                diamond.style.animationDelay = delay + 's';
-                diamond.style.opacity = opacity;
-
-                container.appendChild(diamond);
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', createDiamonds);
-
-        let resizeTimeout;
-        window.addEventListener('resize', function() {
-            clearTimeout(resizeTimeout);
-            resizeTimeout = setTimeout(createDiamonds, 500);
-        });
-    </script>
-
+    <script src="js/burger.js"></script>
 </body>
 </html>
